@@ -14,7 +14,7 @@ export default function ProductClient({ slug }) {
   }
 
   return (
-    <div className="container py-12 grid md:grid-cols-2 gap-12">
+    <div className="container product-detail grid md:grid-cols-2 gap-12">
       <div className="bg-[#e9e9e6]">
         <img src={product.image} alt={product.name} className="w-full h-full max-h-[720px] object-cover" />
       </div>
