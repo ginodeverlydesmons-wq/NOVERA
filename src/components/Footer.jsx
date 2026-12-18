@@ -1,11 +1,13 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+
 export default function Footer() {
-  return <footer className="bg-ink text-white mt-24">
-    <div className="container py-16 grid md:grid-cols-3 gap-12">
-      <div><div className="font-black text-3xl tracking-[-.08em]">NOVERA</div><p className="text-white/55 text-sm mt-4 max-w-xs">Le streetwear dans sa forme essentielle. Des pièces faciles à porter, pensées pour le quotidien.</p></div>
-      <div><p className="eyebrow mb-5 text-white/50">Explorer</p><div className="flex flex-col gap-3 text-sm text-white/80"><Link href="/boutique">La boutique</Link><Link href="/#collection">La collection</Link><Link href="/faq">FAQ</Link></div></div>
-      <div><p className="eyebrow mb-5 text-white/50">Informations</p><div className="flex flex-col gap-3 text-sm text-white/80"><Link href="/contact">Contact</Link><Link href="/livraison">Livraison & retours</Link><Link href="/legal">Mentions légales</Link><Link href="/cgv">CGV</Link><Link href="/confidentialite">Confidentialité</Link></div></div>
+  return <footer className="site-footer">
+    <div className="container footer-main">
+      <div className="footer-brand"><Link href="/" className="footer-wordmark">NOVERA<span>®</span></Link><p>Le vestiaire urbain, en toute simplicité.<br/>Trouvez votre rythme. Créez votre style.</p><span className="footer-location">STREETWEAR / FRANCE</span></div>
+      <div className="footer-column"><p className="eyebrow">DÉCOUVRIR</p><Link href="/boutique">La boutique <ArrowUpRight size={13}/></Link><Link href="/#selection">La sélection <ArrowUpRight size={13}/></Link><Link href="/faq">FAQ <ArrowUpRight size={13}/></Link></div>
+      <div className="footer-column"><p className="eyebrow">BESOIN D'AIDE ?</p><Link href="/contact">Nous contacter <ArrowUpRight size={13}/></Link><Link href="/livraison">Livraison & retours <ArrowUpRight size={13}/></Link><Link href="/cgv">Conditions de vente <ArrowUpRight size={13}/></Link><Link href="/confidentialite">Confidentialité <ArrowUpRight size={13}/></Link><Link href="/legal">Mentions légales <ArrowUpRight size={13}/></Link></div>
     </div>
-    <div className="container border-t border-white/15 py-6 flex flex-col sm:flex-row gap-3 justify-between text-[10px] text-white/45"><span>© {new Date().getFullYear()} NOVERA. Tous droits réservés.</span><span>Site de démonstration — produits fictifs.</span></div>
+    <div className="container footer-bottom"><span>© {new Date().getFullYear()} NOVERA. TOUS DROITS RÉSERVÉS.</span><span>DESIGN INDÉPENDANT — FRANCE</span><Link href="/">RETOUR EN HAUT ↑</Link></div>
   </footer>;
 }
