@@ -1,31 +1,61 @@
 "use client";
 
 import Link from "next/link";
+import { ArrowDownRight, ArrowUpRight, MoveRight } from "lucide-react";
 import ProductCard from "../components/ProductCard";
 import { products } from "../data/products";
+
 export default function Home() {
-  return <>
-    <section className="bg-[#e9e9e6]">
-      <div className="container min-h-[570px] md:min-h-[680px] grid md:grid-cols-2 items-center gap-8 py-16">
-        <div className="fade-up max-w-xl">
-          <p className="eyebrow mb-7">NOUVELLE COLLECTION · 2026</p>
-          <h1 className="display">OWN<br/>YOUR<br/><span className="text-white">DIRECTION.</span></h1>
-          <p className="mt-8 text-sm text-[#555] max-w-sm leading-7">Des essentiels streetwear aux lignes simples. Une identité, votre façon de la porter.</p>
-          <Link href="/boutique" className="btn mt-8">Découvrir la collection</Link>
+  return (
+    <>
+      <section className="hero-shell">
+        <div className="container hero-grid">
+          <div className="hero-copy fade-up">
+            <p className="eyebrow hero-kicker"><span className="kicker-line" /> Nouvelle collection — 01 / 26</p>
+            <h1 className="hero-title">L'ALLURE<br />EN <span>MOUVEMENT.</span></h1>
+            <p className="hero-description">Des essentiels streetwear. Des coupes libres. Une identité qui ne suit personne.</p>
+            <div className="hero-actions">
+              <Link href="/boutique" className="btn">Explorer la collection <ArrowUpRight size={15}/></Link>
+              <a href="#selection" className="text-link">Découvrir NOVERA <ArrowDownRight size={15}/></a>
+            </div>
+            <div className="hero-index"><span>01</span><span className="index-rule"/><span>04</span><span className="index-caption">L'ÉDITION ESSENTIELLE</span></div>
+          </div>
+          <div className="hero-visual">
+            <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1400&q=90" alt="Look streetwear contemporain" />
+            <div className="hero-image-label"><span>NVR / STUDIO</span><span>COLLECTION 001</span></div>
+            <div className="hero-stamp">N°<br/>001</div>
+          </div>
         </div>
-        <div className="relative h-[380px] md:h-[540px] overflow-hidden">
-          <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1200&q=90" alt="Silhouette streetwear en extérieur"/>
-          <div className="absolute bottom-5 left-5 bg-white px-4 py-3"><p className="eyebrow">NOVERA / 001</p><p className="text-xs mt-1">Essentiels du quotidien</p></div>
+        <div className="hero-bottom container"><span>CONÇU POUR LE QUOTIDIEN</span><span>PARIS — FRANCE</span><span>STYLE SANS FRONTIÈRES ↘</span></div>
+      </section>
+
+      <section className="ticker" aria-label="Univers NOVERA">
+        <div className="ticker-track"><span>MOVE DIFFERENT</span><i>✳</i><span>OWN YOUR SPACE</span><i>✳</i><span>EVERYDAY UNIFORM</span><i>✳</i><span>MOVE DIFFERENT</span><i>✳</i><span>OWN YOUR SPACE</span></div>
+      </section>
+
+      <section id="selection" className="container section-block">
+        <div className="section-heading">
+          <div><p className="eyebrow muted-kicker">01 — LA SÉLECTION</p><h2 className="section-title">Les pièces<br/><span>essentielles.</span></h2></div>
+          <div className="heading-side"><p>Une sélection de silhouettes pensées pour composer votre propre uniforme.</p><Link href="/boutique" className="text-link">Tout découvrir <MoveRight size={15}/></Link></div>
         </div>
-      </div>
-    </section>
-    <section id="collection" className="container py-24">
-      <div className="flex items-end justify-between mb-10"><div><p className="eyebrow text-muted mb-4">SÉLECTION NOVERA</p><h2 className="section-title">Les essentiels.</h2></div><Link href="/boutique" className="hidden sm:block text-xs underline underline-offset-4">Voir toute la boutique</Link></div>
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-10">{products.slice(0,4).map(product => <ProductCard key={product.id} product={product}/>)}</div>
-    </section>
-    <section className="bg-ink text-white py-24">
-      <div className="container grid md:grid-cols-2 gap-12 items-center"><div><p className="eyebrow text-white/50 mb-5">L'ÉTAT D'ESPRIT NOVERA</p><h2 className="section-title text-4xl md:text-6xl">Simple.<br/>Libre.<br/>À votre image.</h2></div><div><p className="text-white/65 text-sm leading-8 max-w-md">NOVERA explore un vestiaire streetwear contemporain : des volumes confortables, des couleurs faciles à associer et des pièces pensées pour durer dans votre dressing.</p><Link href="/boutique" className="btn btn-light mt-8">Explorer les pièces</Link></div></div>
-    </section>
-    <section className="container py-24 text-center"><p className="eyebrow text-muted mb-4">RESTONS EN CONTACT</p><h2 className="section-title">Recevez les nouveautés.</h2><p className="text-sm text-muted mt-4">La newsletter NOVERA arrive bientôt.</p><form className="max-w-md mx-auto flex mt-8 border-b border-ink" onSubmit={e=>e.preventDefault()}><label className="sr-only" htmlFor="newsletter">Adresse e-mail</label><input id="newsletter" type="email" required placeholder="Votre adresse e-mail" className="bg-transparent flex-1 py-4 outline-none text-sm"/><button className="text-xs font-bold uppercase tracking-widest">M'inscrire</button></form></section>
-  </>;
+        <div className="product-grid">{products.slice(0,4).map((product,index)=><div className="product-reveal" key={product.id}><ProductCard product={product}/><span className="product-number">0{index+1} / NVR</span></div>)}</div>
+      </section>
+
+      <section className="manifesto">
+        <div className="container manifesto-grid">
+          <div className="manifesto-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=90" alt="Silhouette mode urbaine" /><span>STREET CULTURE / 001</span></div>
+          <div className="manifesto-copy"><p className="eyebrow">02 — NOTRE ÉTAT D'ESPRIT</p><h2>Pas besoin<br/>d'en faire <em>trop.</em></h2><p>NOVERA imagine un vestiaire urbain aux lignes nettes et aux volumes confortables. Des pièces faciles à associer, faites pour suivre votre rythme et laisser votre style parler.</p><Link href="/boutique" className="btn btn-inverted">Trouver votre essentiel <ArrowUpRight size={15}/></Link><div className="manifesto-foot"><span>LESS NOISE.</span><span>MORE YOU.</span></div></div>
+        </div>
+      </section>
+
+      <section className="container values-section">
+        <div className="values-intro"><p className="eyebrow muted-kicker">03 — L'EXPÉRIENCE NOVERA</p><h2 className="section-title">Le style,<br/>sans détour.</h2></div>
+        <div className="value-list"><div><span>01</span><h3>Des essentiels faciles à porter</h3><p>Des pièces polyvalentes pour construire votre vestiaire.</p></div><div><span>02</span><h3>Une sélection pensée avec soin</h3><p>Des formes et des couleurs qui traversent les tendances.</p></div><div><span>03</span><h3>Une expérience simple</h3><p>Une boutique claire, intuitive et agréable sur mobile.</p></div></div>
+      </section>
+
+      <section className="newsletter">
+        <div className="container newsletter-inner"><p className="eyebrow">NVR — THE INNER CIRCLE</p><h2>Entrez dans<br/><span>le mouvement.</span></h2><p>Recevez les nouvelles collections et les actualités NOVERA.</p><form className="newsletter-form" onSubmit={e=>e.preventDefault()}><label className="sr-only" htmlFor="newsletter">Votre adresse e-mail</label><input id="newsletter" type="email" required placeholder="Votre adresse e-mail"/><button type="submit" aria-label="S'inscrire à la newsletter"><ArrowUpRight/></button></form><small>Inscription de démonstration — aucun e-mail n'est envoyé pour le moment.</small></div>
+      </section>
+    </>
+  );
 }
