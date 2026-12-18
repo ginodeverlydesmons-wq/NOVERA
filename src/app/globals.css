@@ -376,3 +376,45 @@ button { cursor: pointer; }
   .boutique-toolbar input { grid-column:auto; }
   .boutique-grid { gap:20px 9px; }
 }
+
+
+/* NOVERA — warm premium lifestyle identity */
+:root { color-scheme: light; }
+body { background:#f7f3eb; color:#302d27; }
+::selection { background:#c5a17e; color:#fff; }
+.site-header { background:rgba(247,243,235,.96); border-bottom-color:#e5ded2; }
+.mobile-nav { background:#f7f3eb; border-top-color:#e5ded2; }
+.mobile-nav a { border-bottom-color:#e5ded2; }
+.announcement { background:#30382f; color:#f8f3e9; }
+.shop-hero { background:#eee7db; }
+.shop-hero-copy h1 span { -webkit-text-stroke-color:#8b6c4d; }
+.shop-season,.shop-overline { color:#8a7057; }
+.shop-primary-btn,.btn { background:#30382f; border-color:#30382f; color:#fff; }
+.shop-primary-btn:hover,.btn:hover { background:#53604e; color:#fff; }
+.shop-benefits { background:#30382f; color:#f8f3e9; }
+.shop-featured { background:#eee7db; }
+.shop-dark-promo,.site-footer { background:#30382f; }
+.shop-dark-promo .shop-overline { color:#c6a987; }
+.dark-promo-inner h2 i { color:#c6a987; }
+.shop-light-btn { background:#f4eadb; color:#30382f; }
+.shop-light-btn:hover { background:#dfcbb2; color:#30382f; }
+.shop-text-link { border-color:#a78360; }
+.category-arrow { border-color:#d6c9b8; }
+.category-tile:hover .category-arrow { background:#30382f; color:#fff; }
+.shop-newsletter { background:#f7f3eb; }
+.shop-newsletter form > div { border-color:#a78360; }
+.card-image { background:#e9dfd1; }
+.card-image img,.shop-hero-photo img,.category-tile > img { filter:none; }
+.product-card button:hover { background:#30382f; border-color:#30382f; }
+.footer-column a:hover { color:#d9bd9c; }
+.brand-mark { color:#30382f; }
+.cart-link b { background:#a87952; }
+.lifestyle-category-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.lifestyle-category-grid .category-tile > img { aspect-ratio:.78; }
+.lifestyle-category-grid .category-tile h3 { font-size:19px; }
+@media(max-width:700px) {
+ .lifestyle-category-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .lifestyle-category-grid .category-tile > img { aspect-ratio:.86; }
+ .lifestyle-category-grid .category-tile h3 { font-size:15px; }
+ .shop-hero { background:#eee7db; }
+}
