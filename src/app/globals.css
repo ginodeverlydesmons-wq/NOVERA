@@ -205,3 +205,138 @@ button { cursor: pointer; }
  .promo-index { position:static; display:block; margin-top:35px; }
  .shop-newsletter { grid-template-columns:1fr; gap:25px; padding-top:65px; padding-bottom:70px; }
 }
+
+
+/* Mobile refinement — NOVERA */
+@media (max-width: 700px) {
+  html, body { width: 100%; overflow-x: hidden; }
+  .container { width: calc(100% - 32px); }
+  .announcement {
+    min-height: 27px;
+    padding: 6px 10px;
+    font-size: 7px;
+    letter-spacing: .075em;
+    line-height: 1.35;
+    flex-wrap: wrap;
+    gap: 3px 7px;
+  }
+  .header-inner {
+    min-height: 64px;
+    display: grid;
+    grid-template-columns: 38px 1fr 42px;
+    gap: 8px;
+  }
+  .mobile-menu {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 42px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #171717;
+  }
+  .brand-mark {
+    justify-self: center;
+    margin: 0;
+    font-size: 25px;
+    line-height: .95;
+  }
+  .brand-mark small { top: 29px; font-size: 6px; }
+  .cart-link {
+    justify-self: end;
+    width: 42px;
+    height: 42px;
+    justify-content: center;
+    gap: 0;
+  }
+  .cart-link span { display: none; }
+  .cart-link b { width: 18px; height: 18px; margin-left: -7px; margin-top: -19px; font-size: 8px; }
+  .mobile-nav { padding: 8px 18px 20px; }
+  .mobile-nav a { min-height: 52px; font-size: 12px; }
+
+  .shop-hero { padding: 12px 0 22px; }
+  .shop-hero-grid { gap: 22px; }
+  .shop-hero-copy { padding: 22px 0 0; }
+  .shop-season, .shop-overline { font-size: 8px; letter-spacing: .14em; }
+  .shop-hero-copy h1 {
+    margin-top: 20px;
+    font-size: clamp(42px, 12.5vw, 58px);
+    line-height: .96;
+    letter-spacing: -.075em;
+    overflow-wrap: anywhere;
+  }
+  .shop-hero-copy > p { margin-top: 17px; font-size: 13px; line-height: 1.7; }
+  .shop-hero-actions { align-items: flex-start; flex-direction: column; gap: 12px; margin-top: 22px; }
+  .shop-primary-btn { width: 100%; min-height: 50px; padding: 0 12px; font-size: 8px; }
+  .shop-hero-actions > span { font-size: 8px; }
+  .shop-hero-photo { height: min(112vw, 360px); min-height: 245px; }
+  .hero-photo-tag { padding: 11px 12px; font-size: 7px; letter-spacing: .09em; }
+  .hero-photo-note { top: 12px; right: 12px; width: 52px; height: 52px; font-size: 7px; }
+
+  .benefits-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 10px;
+    padding: 15px 0;
+  }
+  .benefits-inner span { align-items: flex-start; gap: 7px; font-size: 7px; line-height: 1.5; letter-spacing: .06em; }
+  .benefits-inner span:last-child { grid-column: 1 / -1; }
+  .benefits-inner svg { flex: 0 0 15px; width: 15px; height: 15px; }
+
+  .shop-section, .shop-featured .shop-section { padding-top: 54px; padding-bottom: 58px; }
+  .shop-section-head { align-items: flex-end; gap: 12px; margin-bottom: 22px; }
+  .shop-section-head h2, .shop-newsletter h2 { margin-top: 10px; font-size: clamp(34px, 10vw, 43px); line-height: .96; }
+  .shop-text-link { flex: 0 0 auto; padding-bottom: 5px; font-size: 7px; letter-spacing: .06em; gap: 4px; }
+  .shop-text-link svg { width: 12px; height: 12px; }
+  .category-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 11px; }
+  .category-tile:last-child { grid-column: auto; width: auto; }
+  .category-tile > img { aspect-ratio:  .86; }
+  .category-label { margin-top: 10px; font-size: 7px; letter-spacing: .1em; }
+  .category-tile > div { margin-top: 6px; }
+  .category-tile h3 { font-size: 13px; line-height: 1.2; }
+  .category-arrow { width: 29px; height: 29px; flex: 0 0 29px; }
+
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 11px; }
+  .product-card { min-width: 0; }
+  .product-card .card-image { aspect-ratio:  .78; }
+  .product-card .card-image > span { top: 8px; left: 8px; padding: 7px 8px; font-size: 7px; letter-spacing: .08em; }
+  .product-card .pt-4 { padding-top: 10px; gap: 6px; }
+  .product-card h3 { font-size: 12px; line-height: 1.3; }
+  .product-card .text-xs { font-size: 10px; line-height: 1.4; }
+  .product-card .text-sm { font-size: 11px; }
+  .product-card button { min-height: 43px; margin-top: 10px; padding: 8px 5px; font-size: 8px; letter-spacing: .08em; }
+
+  .shop-dark-promo { padding: 58px 0; }
+  .dark-promo-inner h2 { margin-top: 19px; font-size: clamp(39px, 11vw, 56px); }
+  .dark-promo-inner p { margin-top: 17px; font-size: 12px; line-height: 1.75; }
+  .shop-light-btn { min-height: 48px; margin-top: 22px; padding: 0 15px; font-size: 8px; }
+  .shop-newsletter { gap: 19px; padding-top: 55px; padding-bottom: 58px; }
+  .shop-newsletter > div > p { font-size: 12px; line-height: 1.7; }
+  .shop-newsletter form { padding-top: 4px; }
+  .shop-newsletter input { font-size: 16px; }
+  .shop-newsletter form button { min-width: 44px; min-height: 44px; }
+
+  .footer-main { grid-template-columns: 1fr 1fr; gap: 30px 16px; padding-top: 44px; padding-bottom: 38px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-wordmark { font-size: 36px; }
+  .footer-brand p { margin-top: 13px; font-size: 11px; }
+  .footer-location { margin-top: 20px; }
+  .footer-column { gap: 13px; }
+  .footer-column .eyebrow { font-size: 8px; letter-spacing: .12em; }
+  .footer-column a { font-size: 10px; line-height: 1.4; }
+  .footer-bottom { align-items: flex-start; gap: 12px; padding-top: 16px; padding-bottom: 18px; line-height: 1.5; }
+  .footer-bottom span:nth-child(2) { display: none; }
+  .footer-bottom a { margin-left: auto; white-space: nowrap; }
+}
+
+/* Compact phones */
+@media (max-width: 360px) {
+  .container { width: calc(100% - 26px); }
+  .shop-section-head { align-items: flex-start; flex-direction: column; }
+  .shop-text-link { align-self: flex-start; }
+  .benefits-inner { grid-template-columns: 1fr; }
+  .benefits-inner span:last-child { grid-column: auto; }
+  .product-grid { gap: 22px 9px; }
+  .product-card button { font-size: 7px; }
+}
