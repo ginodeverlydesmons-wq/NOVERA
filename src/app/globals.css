@@ -340,3 +340,39 @@ button { cursor: pointer; }
   .product-grid { gap: 22px 9px; }
   .product-card button { font-size: 7px; }
 }
+
+
+/* Mobile shop polish: catalogue, product details and cart */
+.boutique-page { padding-top: 56px; padding-bottom: 76px; }
+.boutique-toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; border-block:1px solid #dededb; padding:14px 0; margin-top:28px; }
+.boutique-toolbar input { min-width:0; flex:1 1 220px; min-height:46px; padding:0 14px; border:1px solid #dededb; background:#fff; font-size:14px; }
+.boutique-toolbar select { min-height:46px; padding:0 12px; border:1px solid #dededb; background:#fff; font-size:12px; }
+.boutique-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px 16px; }
+.product-detail { padding-top:52px; padding-bottom:70px; }
+.cart-page { padding-top:52px; padding-bottom:70px; }
+@media(max-width:700px) {
+  .boutique-page { padding-top:34px; padding-bottom:52px; }
+  .boutique-page > h1 { font-size:clamp(39px,11vw,50px); }
+  .boutique-page > p:not(.eyebrow) { font-size:13px; line-height:1.6; }
+  .boutique-toolbar { display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-top:22px; padding:12px 0; }
+  .boutique-toolbar input { grid-column:1 / -1; width:100%; min-height:48px; font-size:16px; }
+  .boutique-toolbar select { width:100%; min-width:0; min-height:46px; padding:0 9px; font-size:12px; }
+  .boutique-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 11px; }
+  .boutique-grid .product-card .card-image { aspect-ratio:.78; }
+  .product-detail { padding-top:22px; padding-bottom:45px; gap:22px; }
+  .product-detail > div:first-child { margin-inline:-16px; }
+  .product-detail > div:first-child img { max-height:430px; object-fit:cover; }
+  .product-detail h1 { font-size:clamp(36px,10vw,48px); }
+  .product-detail .btn { width:100%; min-height:50px; }
+  .cart-page { padding-top:34px; padding-bottom:50px; }
+  .cart-page > h1 { font-size:42px; }
+  .cart-items { gap:18px; }
+  .cart-item { gap:12px; padding-bottom:18px; }
+  .cart-item img { width:104px; height:124px; flex:0 0 104px; object-fit:cover; }
+  .cart-summary { padding:18px; }
+}
+@media(max-width:360px) {
+  .boutique-toolbar { grid-template-columns:1fr; }
+  .boutique-toolbar input { grid-column:auto; }
+  .boutique-grid { gap:20px 9px; }
+}
