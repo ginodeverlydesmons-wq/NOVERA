@@ -5,8 +5,8 @@ import CartProvider from "../components/CartProvider";
 import CookieBanner from "../components/CookieBanner";
 
 export const metadata = {
-  title: { default: "NOVERA — Streetwear", template: "%s | NOVERA" },
-  description: "Découvrez NOVERA, une sélection de vêtements streetwear aux lignes modernes.",
+  title: { default: "NOVERA — Lifestyle Store", template: "%s | NOVERA" },
+  description: "Découvrez NOVERA : mode, parfums, montres et accessoires dans une sélection lifestyle.",
   metadataBase: new URL("https://novera.fr")
 };
 
