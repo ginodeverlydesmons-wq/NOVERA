@@ -3,11 +3,12 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Truck, RotateCcw, ShieldCheck } from "lucide-react";
 import ProductCard from "../components/ProductCard";
-import { products } from "../data/products";
+import { useProducts } from "../hooks/useProducts";
 
 const categories = [{"name":"Mode","label":"01 / VÊTEMENTS","image":"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"},{"name":"Parfums","label":"02 / BEAUTÉ","image":"https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85"},{"name":"Montres","label":"03 / ACCESSOIRES","image":"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"},{"name":"Accessoires","label":"04 / DÉTAILS","image":"https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85"}];
 
 export default function Home() {
+  const { products } = useProducts();
   return (
     <>
       <section className="shop-hero">
