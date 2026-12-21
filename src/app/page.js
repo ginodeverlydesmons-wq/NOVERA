@@ -14,15 +14,15 @@ export default function Home() {
       <section className="shop-hero">
         <div className="container shop-hero-grid">
           <div className="shop-hero-copy">
-            <span className="shop-season">L’UNIVERS NOVERA / SÉLECTION 001</span>
+            <span className="shop-season">SILVER GENERATION / COLLECTION 001</span>
             <h1>LE STYLE<br/><span>AU QUOTIDIEN.</span></h1>
             <p>Mode, parfums, montres et accessoires : découvrez une sélection pensée pour accompagner votre quotidien.</p>
             <div className="shop-hero-actions"><Link href="/boutique" className="shop-primary-btn">ACHETER LA COLLECTION <ArrowUpRight size={16}/></Link><span>MODE · BEAUTÉ · ACCESSOIRES</span></div>
           </div>
           <div className="shop-hero-photo">
-            <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1500&q=90" alt="Sélection lifestyle NOVERA"/>
-            <div className="hero-photo-tag"><b>NOVERA / 001</b><span>STYLE · BEAUTÉ · ACCESSOIRES</span></div>
-            <div className="hero-photo-note">NOUVEAU<br/>DROP</div>
+            <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1500&q=90" alt="Sélection lifestyle SG"/>
+            <div className="hero-photo-tag"><b>SG / 001</b><span>STYLE · BEAUTÉ · ACCESSOIRES</span></div>
+            <div className="hero-photo-note">COLLECTION<br/>01</div>
           </div>
         </div>
       </section>
@@ -36,14 +36,14 @@ export default function Home() {
 
       <section className="shop-featured">
         <div className="container shop-section">
-          <div className="shop-section-head"><div><span className="shop-overline">LA SÉLECTION DU MOMENT</span><h2>À LA UNE<br/><em>CHEZ NOVERA.</em></h2></div><Link href="/boutique" className="shop-text-link">VOIR LES 8 ARTICLES <ArrowRight size={15}/></Link></div>
+          <div className="shop-section-head"><div><span className="shop-overline">LA SÉLECTION DU MOMENT</span><h2>À LA UNE<br/><em>CHEZ SG.</em></h2></div><Link href="/boutique" className="shop-text-link">DÉCOUVRIR LA SÉLECTION <ArrowRight size={15}/></Link></div>
           <div className="product-grid">{products.slice(0,4).map(product=><ProductCard key={product.id} product={product}/>)}</div>
         </div>
       </section>
 
-      <section className="shop-dark-promo"><div className="container dark-promo-inner"><span className="shop-overline">NOVERA / NOTRE VISION</span><h2>BIEN PLUS<br/><i>QU’UNE BOUTIQUE.</i></h2><p>Un univers qui réunit style, soin et accessoires, avec de nouvelles catégories au fil du temps.</p><Link href="/boutique" className="shop-light-btn">DÉCOUVRIR NOVERA <ArrowUpRight size={16}/></Link><span className="promo-index">NVR — EST. 2026</span></div></section>
+      <section className="shop-dark-promo"><div className="container dark-promo-inner"><span className="shop-overline">SG / NOTRE VISION</span><h2>BIEN PLUS<br/><i>QU’UNE BOUTIQUE.</i></h2><p>Un univers qui réunit style, soin et accessoires, avec de nouvelles catégories au fil du temps.</p><Link href="/boutique" className="shop-light-btn">DÉCOUVRIR SG <ArrowUpRight size={16}/></Link><span className="promo-index">SG — SILVER GENERATION</span></div></section>
 
-      <section className="container shop-newsletter"><div><span className="shop-overline">SUIVEZ L’UNIVERS NOVERA</span><h2>LES NOUVEAUTÉS,<br/><em>EN PREMIER.</em></h2><p>Recevez les nouveautés, les sélections et les prochains lancements NOVERA.</p></div><form onSubmit={event=>event.preventDefault()}><label htmlFor="newsletter-email">VOTRE ADRESSE E-MAIL</label><div><input id="newsletter-email" type="email" placeholder="nom@exemple.fr" required/><button type="submit" aria-label="S'inscrire"><ArrowUpRight/></button></div><small>Formulaire de démonstration : l'inscription n'est pas encore connectée.</small></form></section>
+      <section className="container shop-newsletter"><div><span className="shop-overline">SUIVEZ L’UNIVERS SG</span><h2>LES NOUVELLES SÉLECTIONS,<br/><em>EN PREMIER.</em></h2><p>Recevez les nouveautés, les sélections et les prochains lancements SG.</p></div><form onSubmit={event=>event.preventDefault()}><label htmlFor="newsletter-email">VOTRE ADRESSE E-MAIL</label><div><input id="newsletter-email" type="email" placeholder="nom@exemple.fr" required/><button type="submit" aria-label="S'inscrire"><ArrowUpRight/></button></div><small>Formulaire de démonstration : l'inscription n'est pas encore connectée.</small></form></section>
     </>
   );
 }
