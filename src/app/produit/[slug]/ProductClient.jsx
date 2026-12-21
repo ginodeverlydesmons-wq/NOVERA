@@ -22,7 +22,7 @@ export default function ProductClient({ slug }) {
         <img src={product.image || product.image_url} alt={product.name} className="w-full h-full max-h-[720px] object-cover" />
       </div>
       <div className="py-5 md:py-12">
-        <p className="eyebrow text-muted">{product.category} / NOVERA</p>
+        <p className="eyebrow text-muted">{product.category} / SG</p>
         <h1 className="section-title mt-5">{product.name}</h1>
         <p className="text-lg mt-5">{Number(product.price).toFixed(2).replace(".", ",")} €</p>
         <p className="text-sm text-muted leading-7 mt-8">{product.description}</p>
