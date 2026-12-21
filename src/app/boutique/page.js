@@ -14,9 +14,9 @@ export default function Boutique() {
 
   return (
     <div className="container boutique-page">
-      <p className="eyebrow text-muted mb-4">LE VESTIAIRE NOVERA</p>
+      <p className="eyebrow text-muted mb-4">SILVER GENERATION — LA BOUTIQUE</p>
       <h1 className="section-title text-5xl">La boutique.</h1>
-      <p className="text-sm text-muted mt-4">Des pièces essentielles, à porter à votre manière.</p>
+      <p className="text-sm text-muted mt-4">Mode, beauté, montres et accessoires : découvrez notre sélection.</p>
       <div className="boutique-toolbar">
         <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Rechercher un produit..." aria-label="Rechercher un produit" />
         <select aria-label="Catégorie" value={category} onChange={(e) => setCategory(e.target.value)}>
