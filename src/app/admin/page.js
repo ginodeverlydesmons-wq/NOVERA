@@ -80,10 +80,10 @@ export default function AdminPage() {
 
   if (!ready) return <div className="container admin-shell">Chargement…</div>;
   if (!supabase) return <div className="container admin-shell"><h1>Configuration nécessaire</h1><p>Ajoute l’URL et la clé publique Supabase dans les variables d’environnement de ton hébergement.</p></div>;
-  if (!session) return <div className="container admin-shell"><div className="admin-login"><p className="eyebrow">ESPACE PRIVÉ NOVERA</p><h1>Administration.</h1><p>Connecte-toi avec le compte administrateur créé dans Supabase.</p><form onSubmit={signIn}><label>E-mail</label><input type="email" value={email} onChange={e=>setEmail(e.target.value)} required/><label>Mot de passe</label><input type="password" value={password} onChange={e=>setPassword(e.target.value)} required/><button className="btn" disabled={busy}>{busy ? "Connexion…" : "Se connecter"}</button></form>{message && <p className="admin-message">{message}</p>}</div></div>;
+  if (!session) return <div className="container admin-shell"><div className="admin-login"><p className="eyebrow">ESPACE PRIVÉ SG</p><h1>Administration.</h1><p>Connecte-toi avec le compte administrateur créé dans Supabase.</p><form onSubmit={signIn}><label>E-mail</label><input type="email" value={email} onChange={e=>setEmail(e.target.value)} required/><label>Mot de passe</label><input type="password" value={password} onChange={e=>setPassword(e.target.value)} required/><button className="btn" disabled={busy}>{busy ? "Connexion…" : "Se connecter"}</button></form>{message && <p className="admin-message">{message}</p>}</div></div>;
 
   return <div className="container admin-shell">
-    <div className="admin-top"><div><p className="eyebrow">NOVERA / BACK OFFICE</p><h1>Administration.</h1><p>Gère les produits visibles dans la boutique.</p></div><button className="admin-outline" onClick={signOut}>Déconnexion</button></div>
+    <div className="admin-top"><div><p className="eyebrow">SG / BACK OFFICE</p><h1>Administration.</h1><p>Gère les produits visibles dans la boutique.</p></div><button className="admin-outline" onClick={signOut}>Déconnexion</button></div>
     {message && <p className="admin-message">{message}</p>}
     <div className="admin-layout">
       <form className="admin-form" onSubmit={save}>
@@ -100,7 +100,7 @@ export default function AdminPage() {
         <label className="admin-check"><input type="checkbox" checked={form.published} onChange={e=>updateField("published",e.target.checked)}/> Publier sur la boutique</label>
         <div className="admin-actions"><button className="btn" disabled={busy}>{busy ? "Enregistrement…" : editing ? "Enregistrer les changements" : "Ajouter le produit"}</button>{editing && <button type="button" className="admin-outline" onClick={()=>{setEditing(null);setForm(emptyProduct);setPhoto(null);}}>Annuler</button>}</div>
       </form>
-      <section className="admin-products"><h2>Catalogue ({items.length})</h2>{items.map(item=><article className="admin-product" key={item.id}><img src={item.image_url || "https://placehold.co/100x120?text=NOVERA"} alt=""/><div><b>{item.name}</b><span>{item.category} · {Number(item.price).toFixed(2)} €</span><small>{item.published ? "Publié" : "Brouillon"}</small></div><button onClick={()=>edit(item)}>Modifier</button><button onClick={()=>remove(item)}>Supprimer</button></article>)}</section>
+      <section className="admin-products"><h2>Catalogue ({items.length})</h2>{items.map(item=><article className="admin-product" key={item.id}><img src={item.image_url || "https://placehold.co/100x120?text=SG"} alt=""/><div><b>{item.name}</b><span>{item.category} · {Number(item.price).toFixed(2)} €</span><small>{item.published ? "Publié" : "Brouillon"}</small></div><button onClick={()=>edit(item)}>Modifier</button><button onClick={()=>remove(item)}>Supprimer</button></article>)}</section>
     </div>
   </div>;
 }
