@@ -455,3 +455,71 @@ body { background:#f7f3eb; color:#302d27; }
  .admin-product img { width:56px; height:65px; grid-row:span 2; }
  .admin-product button { justify-self:start; }
 }
+
+
+/* SG — SILVER GENERATION / identité luxe noir & or */
+:root { color-scheme: light; }
+body { background:#f4f1eb; color:#171615; }
+::selection { background:#b18a4d; color:#fff; }
+.announcement { background:#090909; color:#d7c19a; letter-spacing:.19em; }
+.site-header { background:rgba(12,12,12,.97); border-bottom:1px solid #342b1d; color:#f5f0e7; }
+.brand-mark,.brand-mark small { color:#f5f0e7; }
+.brand-mark { align-items:center; flex-direction:column; gap:5px; letter-spacing:.2em; }
+.brand-mark .sg-monogram { font-family:Georgia,serif; font-size:30px; line-height:1; letter-spacing:.06em; color:#c7a46a; }
+.brand-mark small { position:static; font-size:7px; letter-spacing:.28em; color:#d7c19a; }
+.desktop-nav a { color:#d6d0c5; letter-spacing:.16em; }
+.desktop-nav a:hover,.footer-column a:hover { color:#c7a46a; }
+.cart-link { color:#f4f0e8; }
+.cart-link b { background:#b18a4d; color:#090909; }
+.mobile-menu { color:#f4f0e8; }
+.mobile-nav { background:#10100f; color:#f4f0e8; border-color:#342b1d; }
+.mobile-nav a { border-color:#342b1d; }
+.mobile-nav p { color:#b18a4d; }
+.shop-hero { background:#10100f; color:#f5f0e7; padding:45px 0 52px; }
+.shop-hero-copy h1 { font-family:Georgia,'Times New Roman',serif; font-weight:500; letter-spacing:-.055em; line-height:.98; }
+.shop-hero-copy h1 span { -webkit-text-stroke:1px #c7a46a; }
+.shop-season,.shop-overline { color:#c7a46a; letter-spacing:.22em; }
+.shop-hero-copy > p { color:#c8c0b4; }
+.shop-primary-btn,.btn { background:#b18a4d; color:#111; border-color:#b18a4d; }
+.shop-primary-btn:hover,.btn:hover { background:#d0b27e; color:#111; }
+.shop-hero-photo { height:530px; background:#080808; }
+.shop-hero-photo img { filter:brightness(.76) contrast(1.08); }
+.hero-photo-tag { background:rgba(5,5,5,.88); color:#f5f0e7; }
+.hero-photo-tag span { color:#c7a46a; }
+.hero-photo-note { border-color:#c7a46a; color:#e4cfaa; border-radius:0; }
+.shop-benefits { background:#b18a4d; color:#111; }
+.benefits-inner svg { color:#111; }
+.shop-section { background:#f4f1eb; }
+.shop-section-head h2,.shop-newsletter h2 { font-family:Georgia,'Times New Roman',serif; font-weight:500; letter-spacing:-.045em; }
+.shop-section-head h2 em,.shop-newsletter h2 em { color:#9b7a4c; }
+.shop-text-link { border-color:#b18a4d; }
+.category-tile > img { filter:none; }
+.category-label { color:#98764a; }
+.category-tile h3 { font-family:Georgia,serif; font-weight:500; }
+.category-arrow { border-color:#c9b895; border-radius:0; }
+.category-tile:hover .category-arrow { background:#b18a4d; color:#111; }
+.shop-featured { background:#e9e3d8; }
+.shop-dark-promo,.site-footer { background:#090909; }
+.shop-dark-promo .shop-overline,.dark-promo-inner h2 i { color:#c7a46a; }
+.dark-promo-inner h2 { font-family:Georgia,'Times New Roman',serif; font-weight:500; letter-spacing:-.045em; }
+.dark-promo-inner p,.footer-brand p { color:#bdb5a8; }
+.shop-light-btn { background:#c7a46a; color:#111; }
+.shop-light-btn:hover { background:#e0c895; color:#111; }
+.shop-newsletter { background:#f4f1eb; }
+.shop-newsletter form > div { border-color:#b18a4d; }
+.footer-wordmark { color:#c7a46a; font-family:Georgia,serif; font-weight:500; letter-spacing:.05em; }
+.footer-column .eyebrow,.footer-location { color:#b18a4d; }
+.footer-column a { color:#ddd5c8; }
+.footer-bottom { border-color:#342b1d; color:#8f877a; }
+.footer-bottom a { color:#c7a46a; }
+.card-image { background:#e5ded2; }
+.product-card h3 { font-family:Georgia,serif; font-weight:500; }
+.product-card button:hover { background:#b18a4d; border-color:#b18a4d; color:#111; }
+@media(max-width:700px) {
+ .brand-mark .sg-monogram { font-size:26px; }
+ .brand-mark small { font-size:6px; letter-spacing:.2em; }
+ .shop-hero { padding:20px 0 28px; }
+ .shop-hero-photo { height:min(112vw,390px); }
+ .shop-hero-copy h1 { font-size:clamp(43px,12vw,61px); }
+ .benefits-inner { background:#b18a4d; }
+}
