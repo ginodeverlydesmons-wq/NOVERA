@@ -13,12 +13,17 @@ export function useProducts() {
     supabase.from("products").select("*").eq("published", true).order("created_at", { ascending: false })
       .then(({ data, error }) => {
         if (!active) return;
-        if (!error && data) setProducts(data.map((p) => ({
-          ...p,
-          image: p.image_url,
-          sizes: p.sizes || [],
-          price: Number(p.price),
-        })));
+        // Keep the SG catalogue visible until real products have been published from the admin area.
+        if (!error && Array.isArray(data) && data.length > 0) {
+          setProducts(data.map((p) => ({
+            ...p,
+            image: p.image_url,
+            sizes: p.sizes || [],
+            price: Number(p.price),
+          })));
+        } else {
+          setProducts(demoProducts);
+        }
         setLoading(false);
       });
     return () => { active = false; };
