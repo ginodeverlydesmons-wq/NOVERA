@@ -5,8 +5,8 @@ import CartProvider from "../components/CartProvider";
 import CookieBanner from "../components/CookieBanner";
 
 export const metadata = {
-  title: { default: "NOVERA — Lifestyle Store", template: "%s | NOVERA" },
-  description: "Découvrez NOVERA : mode, parfums, montres et accessoires dans une sélection lifestyle.",
+  title: { default: "SG — Silver Generation", template: "%s | SG" },
+  description: "Silver Generation : mode, parfums, montres et accessoires sélectionnés avec soin.",
   metadataBase: new URL("https://novera.fr")
 };
 
