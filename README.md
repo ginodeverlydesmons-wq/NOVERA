@@ -1,4 +1,6 @@
-# NOVERA — Boutique streetwear
+# SG — Silver Generation
+
+Boutique lifestyle : mode, parfums, montres et accessoires.
 
 Maquette de boutique e-commerce en français, construite avec Next.js 14, React et Tailwind CSS.
 
