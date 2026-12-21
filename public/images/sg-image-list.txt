@@ -1,0 +1,7 @@
+sg-image-list.txt
+sg-montre-cristaux.jpg
+sg-montre-skeleton-acier-or.jpg
+sg-montre-squelette-noir-or.jpg
+sg-parfum-eclat-imperial.jpg
+sg-parfum-prestige.jpg
+sg-parfum-signature.jpg
