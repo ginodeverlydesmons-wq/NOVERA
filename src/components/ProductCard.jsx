@@ -7,7 +7,7 @@ export default function ProductCard({ product }) {
     <Link href={"/produit/?slug=" + encodeURIComponent(product.slug)} className="block">
       <div className="card-image relative">
         <img src={product.image} alt={product.name} loading="lazy"/>
-        <span className="absolute top-3 left-3 bg-white px-3 py-2 text-[9px] uppercase tracking-widest">NOVERA EDITION</span>
+        <span className="absolute top-3 left-3 bg-white px-3 py-2 text-[9px] uppercase tracking-widest">SG SELECTION</span>
       </div>
       <div className="pt-4 flex justify-between gap-3"><div><h3 className="font-semibold text-sm">{product.name}</h3><p className="text-xs text-muted mt-1">{product.category} · {product.color}</p></div><p className="text-sm font-semibold whitespace-nowrap">{Number(product.price).toFixed(2).replace(".", ",")} €</p></div>
     </Link>
