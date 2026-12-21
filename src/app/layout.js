@@ -7,7 +7,7 @@ import CookieBanner from "../components/CookieBanner";
 export const metadata = {
   title: { default: "SG — Silver Generation", template: "%s | SG" },
   description: "Silver Generation : mode, parfums, montres et accessoires sélectionnés avec soin.",
-  metadataBase: new URL("https://novera.fr")
+  metadataBase: new URL("https://ginodeverlydesmons-wq.github.io/NOVERA/")
 };
 
 export default function RootLayout({ children }) {
