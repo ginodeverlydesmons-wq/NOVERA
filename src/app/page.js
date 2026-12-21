@@ -6,9 +6,9 @@ import ProductCard from "../components/ProductCard";
 import { useProducts } from "../hooks/useProducts";
 
 const categories = [
-  { name: "Montres", label: "01 / HAUTE HORLOGERIE", image: "/NOVERA/images/sg-montre-squelette-noir-or.jpg" },
-  { name: "Parfums", label: "02 / SIGNATURES OLFACTIVES", image: "/NOVERA/images/sg-parfum-eclat-imperial.jpg" },
-  { name: "Éditions SG", label: "03 / PIÈCES SIGNATURE", image: "/NOVERA/images/sg-montre-cristaux.jpg" }
+  { name: "Montres", label: "01 / HAUTE HORLOGERIE", image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1000&q=90" },
+  { name: "Parfums", label: "02 / SIGNATURES OLFACTIVES", image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1000&q=90" },
+  { name: "Éditions SG", label: "03 / PIÈCES SIGNATURE", image: "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=1000&q=90" }
 ];
 
 export default function Home() {
@@ -24,7 +24,7 @@ export default function Home() {
             <div className="shop-hero-actions"><Link href="/boutique" className="shop-primary-btn">DÉCOUVRIR LA COLLECTION <ArrowUpRight size={16}/></Link><span>HORLOGERIE · PARFUMS</span></div>
           </div>
           <div className="shop-hero-photo">
-            <img src="/NOVERA/images/sg-montre-skeleton-acier-or.jpg" alt="Montre de prestige SG, inspiration horlogère"/>
+            <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1500&q=90" alt="Montre de prestige SG, inspiration horlogère"/>
             <div className="hero-photo-tag"><b>SG / 001</b><span>SWISS GENESIS</span></div>
             <div className="hero-photo-note">THE ART<br/>OF TIME</div>
           </div>
