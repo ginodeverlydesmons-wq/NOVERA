@@ -1,10 +1,68 @@
 export const products = [
-  { id: "hoodie-core", slug: "hoodie-core", name: "Hoodie Core", category: "Sweats", price: 59.90, color: "Noir", sizes: ["XS","S","M","L","XL"], image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85", description: "Un hoodie à la coupe ample, pensé pour accompagner le quotidien." },
-  { id: "tee-essential", slug: "tee-essential", name: "T-shirt Essential", category: "T-shirts", price: 29.90, color: "Blanc", sizes: ["XS","S","M","L","XL"], image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85", description: "Un essentiel minimaliste à porter seul ou en superposition." },
-  { id: "cargo-form", slug: "cargo-form", name: "Cargo Form", category: "Pantalons", price: 69.90, color: "Noir", sizes: ["XS","S","M","L","XL"], image: "https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=900&q=85", description: "Un pantalon cargo à l'allure urbaine et à la silhouette décontractée." },
-  { id: "sweat-studio", slug: "sweat-studio", name: "Sweat Studio", category: "Sweats", price: 54.90, color: "Gris", sizes: ["XS","S","M","L","XL"], image: "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=900&q=85", description: "Un sweat sobre aux lignes simples et faciles à associer." },
-  { id: "tee-heavy", slug: "tee-heavy", name: "T-shirt Heavy", category: "T-shirts", price: 34.90, color: "Noir", sizes: ["XS","S","M","L","XL"], image: "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=900&q=85", description: "Un t-shirt au style affirmé, pour une tenue streetwear épurée." },
-  { id: "pants-relaxed", slug: "pants-relaxed", name: "Pantalon Relaxed", category: "Pantalons", price: 64.90, color: "Gris", sizes: ["XS","S","M","L","XL"], image: "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85", description: "Une coupe décontractée qui complète les silhouettes du quotidien." },
-  { id: "cap-minimal", slug: "cap-minimal", name: "Casquette Minimal", category: "Accessoires", price: 24.90, color: "Noir", sizes: ["TU"], image: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85", description: "Une casquette minimaliste pour finaliser une tenue." },
-  { id: "zip-layer", slug: "zip-layer", name: "Zip Layer", category: "Sweats", price: 74.90, color: "Gris", sizes: ["XS","S","M","L","XL"], image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85", description: "Une veste zippée inspirée des essentiels streetwear." }
+  {
+    id: "sg-skeleton-01",
+    slug: "sg-skeleton-01",
+    name: "SG Skeleton — Noir & Or",
+    category: "Montres",
+    price: 189.90,
+    color: "Acier, noir et or",
+    sizes: ["Unique"],
+    image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1100&q=90",
+    description: "Une montre squelette au cadran ouvert, pensée pour mettre en valeur les rouages et les finitions dorées."
+  },
+  {
+    id: "sg-automatic-02",
+    slug: "sg-automatic-02",
+    name: "SG Automatic — Édition Acier",
+    category: "Montres",
+    price: 219.90,
+    color: "Acier et noir",
+    sizes: ["Unique"],
+    image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1100&q=90",
+    description: "Une silhouette horlogère élégante avec bracelet acier et cadran travaillé."
+  },
+  {
+    id: "sg-royal-03",
+    slug: "sg-royal-03",
+    name: "SG Royal — Cristal & Or",
+    category: "Montres",
+    price: 249.90,
+    color: "Or et cristaux",
+    sizes: ["Unique"],
+    image: "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=1100&q=90",
+    description: "Une montre de caractère aux détails lumineux et aux accents dorés."
+  },
+  {
+    id: "sg-classic-04",
+    slug: "sg-classic-04",
+    name: "SG Classic — Cuir Noir",
+    category: "Montres",
+    price: 169.90,
+    color: "Noir et or",
+    sizes: ["Unique"],
+    image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1100&q=90",
+    description: "Une montre habillée sur bracelet noir, avec une présence sobre et raffinée."
+  },
+  {
+    id: "sg-parfum-prestige",
+    slug: "sg-parfum-prestige",
+    name: "SG Prestige — Eau de parfum",
+    category: "Parfums",
+    price: 69.90,
+    color: "Noir et or",
+    sizes: ["100 ml"],
+    image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1100&q=90",
+    description: "Une fragrance SG présentée dans un flacon sombre aux finitions dorées."
+  },
+  {
+    id: "sg-parfum-eclat",
+    slug: "sg-parfum-eclat",
+    name: "SG Éclat Impérial — Eau de parfum",
+    category: "Parfums",
+    price: 74.90,
+    color: "Ambre et noir",
+    sizes: ["100 ml"],
+    image: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1100&q=90",
+    description: "Une création parfumée à l'allure élégante, dans un flacon aux lignes sculptées."
+  }
 ];
