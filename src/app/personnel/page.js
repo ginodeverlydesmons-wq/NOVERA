@@ -12,7 +12,7 @@ const roleNames = {
 };
 
 const roleDescriptions = {
-  admin: "Accès complet à la gestion de NOVERA et aux outils du personnel.",
+  admin: "Accès complet à la gestion de SG et aux outils du personnel.",
   product_manager: "Gestion du catalogue : articles, photos, descriptions et prix.",
   order_manager: "Espace prévu pour le suivi et la mise à jour des commandes.",
   customer_support: "Espace prévu pour le traitement des demandes des clients.",
@@ -46,7 +46,7 @@ export default function PersonnelPage() {
     }
     if (!data) {
       setRole("");
-      setMessage("Ce compte n'a pas encore été ajouté à l'équipe NOVERA. Contacte l'administrateur.");
+      setMessage("Ce compte n'a pas encore été ajouté à l'équipe SG. Contacte l'administrateur.");
       return;
     }
     setRole(data.role);
@@ -89,7 +89,7 @@ export default function PersonnelPage() {
   if (!session) return (
     <div className="container admin-shell">
       <div className="admin-login">
-        <p className="eyebrow">NOVERA / ESPACE ÉQUIPE</p>
+        <p className="eyebrow">SG / ESPACE ÉQUIPE</p>
         <h1>Bienvenue.</h1>
         <p>Connecte-toi avec les identifiants personnels fournis par l'administrateur.</p>
         <form onSubmit={signIn}>
@@ -107,7 +107,7 @@ export default function PersonnelPage() {
   if (!role) return (
     <div className="container admin-shell">
       <div className="admin-login">
-        <p className="eyebrow">NOVERA / ACCÈS ÉQUIPE</p>
+        <p className="eyebrow">SG / ACCÈS ÉQUIPE</p>
         <h1>Accès non attribué.</h1>
         <p>{message || "Ton compte n'a pas encore de rôle."}</p>
         <button className="admin-outline" onClick={signOut}>Déconnexion</button>
@@ -118,7 +118,7 @@ export default function PersonnelPage() {
   return (
     <div className="container admin-shell">
       <div className="admin-top">
-        <div><p className="eyebrow">NOVERA / ESPACE PERSONNEL</p><h1>Bonjour, {displayName}.</h1><p>{roleNames[role]}</p></div>
+        <div><p className="eyebrow">SG / ESPACE PERSONNEL</p><h1>Bonjour, {displayName}.</h1><p>{roleNames[role]}</p></div>
         <button className="admin-outline" onClick={signOut}>Déconnexion</button>
       </div>
       <section className="admin-products">
@@ -129,8 +129,8 @@ export default function PersonnelPage() {
             <Link className="btn" href="/admin">{role === "admin" ? "Ouvrir l'administration" : "Gérer les produits"}</Link>
           </div>
         )}
-        {role === "order_manager" && <p className="admin-message">Le module de gestion des commandes sera activé lorsque le système de commandes NOVERA sera connecté.</p>}
-        {role === "customer_support" && <p className="admin-message">Le module du service client sera activé lorsque la messagerie client NOVERA sera connectée.</p>}
+        {role === "order_manager" && <p className="admin-message">Le module de gestion des commandes sera activé lorsque le système de commandes SG sera connecté.</p>}
+        {role === "customer_support" && <p className="admin-message">Le module du service client sera activé lorsque la messagerie client SG sera connectée.</p>}
         {role === "admin" && <p className="admin-message">La création des comptes du personnel et l'attribution de leurs rôles doivent être réalisées par l'administrateur dans Supabase pour le moment.</p>}
       </section>
     </div>
