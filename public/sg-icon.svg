@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#090909"/>
+  <rect x="22" y="22" width="468" height="468" fill="none" stroke="#b18a4d" stroke-width="5"/>
+  <text x="256" y="278" text-anchor="middle" fill="#c7a46a" font-family="Georgia,serif" font-size="190" letter-spacing="8">SG</text>
+  <path d="M110 330H402" stroke="#b18a4d" stroke-width="3"/>
+  <text x="256" y="375" text-anchor="middle" fill="#f4f1eb" font-family="Arial,sans-serif" font-size="25" letter-spacing="7">SILVER GENERATION</text>
+</svg>
