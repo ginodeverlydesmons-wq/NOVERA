@@ -583,3 +583,18 @@ body{background:#11100f;color:#f2eee6}
 @media(max-width:1050px){.sg-favorites-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.sg-header-favorites{width:28px}.sg-favorites-hero{padding:65px 0 40px}.sg-favorites-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}}
 @media(max-width:420px){.sg-favorites-grid{grid-template-columns:1fr}}
+
+
+/* SG — fines particules champagne dans le sillage du curseur */
+.sg-cursor-particle{
+ position:fixed;z-index:10002;width:var(--particle-size);height:var(--particle-size);
+ border-radius:50%;pointer-events:none;background:#e8c78f;
+ box-shadow:0 0 7px 2px rgba(220,177,105,.48);
+ transform:translate(-50%,-50%);animation:sg-cursor-sparkle .72s ease-out forwards;
+}
+@keyframes sg-cursor-sparkle{
+ 0%{opacity:.95;transform:translate(-50%,-50%) scale(1)}
+ 35%{opacity:.8}
+ 100%{opacity:0;transform:translate(calc(-50% + var(--particle-drift-x)),calc(-50% + var(--particle-drift-y))) scale(.12)}
+}
+@media(prefers-reduced-motion:reduce){.sg-cursor-particle{display:none}}
