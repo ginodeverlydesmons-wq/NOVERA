@@ -37,7 +37,7 @@ export default function Home() {
 
       <section className="container shop-section sg-collections">
         <div className="shop-section-head"><div><span className="shop-overline">L’UNIVERS SILVER GENERATION</span><h2>UNE SIGNATURE.<br/><em>PLUSIEURS EXPRESSIONS.</em></h2></div><Link href="/boutique" className="shop-text-link">EXPLORER LA MAISON <ArrowRight size={15}/></Link></div>
-        <div className="category-grid lifestyle-category-grid">{categories.map((category)=><Link href="/boutique" className="category-tile sg-category-tile" key={category.name}><img src={category.image} alt={category.name}/><span className="category-label">{category.label}</span><div><h3>{category.name}</h3><span className="category-arrow"><ArrowUpRight size={19}/></span></div><p>{category.note}</p></Link>)}</div>
+        <div className="category-grid lifestyle-category-grid">{categories.map((category)=><Link href="/boutique" className="category-tile sg-category-tile" key={category.name}><img src={category.image} alt={category.name}/><div className="sg-image-corner"><b>SG</b><span>SILVER GENERATION</span></div><span className="category-label">{category.label}</span><div><h3>{category.name}</h3><span className="category-arrow"><ArrowUpRight size={19}/></span></div><p>{category.note}</p></Link>)}</div>
       </section>
 
       <section className="shop-featured sg-featured" id="selection">
