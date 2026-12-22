@@ -547,7 +547,6 @@ body{background:#11100f;color:#f2eee6}
 .sg-card-favorite.is-active{background:#c5a16b;color:#17130e;animation:sg-heart-pop .35s ease}
 .sg-scroll-progress{position:fixed;z-index:10001;top:0;left:0;width:0;height:2px;background:linear-gradient(90deg,#8e6d3e,#f0d7a8,#a57e48);box-shadow:0 0 9px #d6b77d;pointer-events:none}
 .sg-cursor-glow{position:fixed;z-index:10000;top:0;left:0;width:22px;height:22px;margin:-11px 0 0 -11px;border:1px solid rgba(222,185,121,.7);border-radius:50%;opacity:0;pointer-events:none;mix-blend-mode:screen;transition:opacity .25s}
-.sg-cursor-glow:after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px;border-radius:50%;background:#e8c78f;box-shadow:0 0 12px 4px #d7ad6c66}
 .sg-back-top{position:fixed;z-index:90;right:25px;bottom:28px;width:46px;height:46px;display:grid;place-items:center;border:1px solid #a98756;border-radius:50%;background:#1c1915;color:#e3c18a;box-shadow:0 8px 28px #0007;animation:sg-backtop-in .3s ease both;transition:transform .2s,background .2s}
 .sg-back-top:hover{transform:translateY(-4px);background:#c5a16b;color:#17130e}
 @keyframes sg-marquee-run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
