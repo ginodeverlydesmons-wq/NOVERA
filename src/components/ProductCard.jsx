@@ -5,7 +5,7 @@ import { useCart } from "./CartProvider";
 export default function ProductCard({ product }) {
   const { add } = useCart();
   return <article className="product-card sg-product-card">
-    <Link href={"/produit/?slug=" + encodeURIComponent(product.slug)} className="sg-product-card-link">
+    <Link href={"/produit/" + encodeURIComponent(product.slug)} className="sg-product-card-link">
       <div className="card-image sg-card-image">
         <img src={product.image || product.image_url} alt={product.name} loading="lazy"/>
         <span className="sg-card-brand">SG · SILVER GENERATION</span>
