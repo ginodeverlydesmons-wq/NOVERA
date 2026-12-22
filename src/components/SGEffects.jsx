@@ -3,11 +3,10 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowUp } from "lucide-react";
 
 export default function SGEffects(){
- const cursor=useRef(null); const progress=useRef(null); const [showTop,setShowTop]=useState(false);
+ const progress=useRef(null); const [showTop,setShowTop]=useState(false);
  useEffect(()=>{
   let lastParticle=0;
   const move=e=>{
-   if(cursor.current){cursor.current.style.transform=`translate3d(${e.clientX}px,${e.clientY}px,0)`;cursor.current.style.opacity="1";}
    if(e.pointerType==="touch"||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
    const now=performance.now();
    if(now-lastParticle<34)return;
@@ -29,5 +28,5 @@ export default function SGEffects(){
   window.addEventListener("pointermove",move,{passive:true});window.addEventListener("scroll",scroll,{passive:true});scroll();
   return()=>{window.removeEventListener("pointermove",move);window.removeEventListener("scroll",scroll);document.querySelectorAll(".sg-cursor-particle").forEach(p=>p.remove());};
  },[]);
- return <><div className="sg-scroll-progress" ref={progress}/><div className="sg-cursor-glow" ref={cursor} aria-hidden="true"/>{showTop&&<button className="sg-back-top" onClick={()=>window.scrollTo({top:0,behavior:"smooth"})} aria-label="Retour en haut"><ArrowUp size={17}/></button>}</>;
+ return <><div className="sg-scroll-progress" ref={progress}/>{showTop&&<button className="sg-back-top" onClick={()=>window.scrollTo({top:0,behavior:"smooth"})} aria-label="Retour en haut"><ArrowUp size={17}/></button>}</>;
 }
