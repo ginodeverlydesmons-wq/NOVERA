@@ -14,7 +14,7 @@ export default function Boutique() {
 
   return (
     <div className="container boutique-page">
-      <p className="eyebrow text-muted mb-4">SG — SWISS GENESIS / COLLECTION</p>
+      <p className="eyebrow text-muted mb-4">SG — SILVER GENERATION / COLLECTION</p>
       <h1 className="section-title text-5xl">La collection.</h1>
       <p className="text-sm text-muted mt-4">Montres mécaniques, pièces signature et parfums SG.</p>
       <div className="boutique-toolbar">
