@@ -5,7 +5,7 @@ import { useCart } from "./CartProvider";
 export default function ProductCard({product}) {
  const {add,toggleFavorite,isFavorite}=useCart();
  const favorite=isFavorite(product);
- const href={"/produit/"+encodeURIComponent(product.slug)};
+ const href = "/produit/" + encodeURIComponent(product.slug);
  return <article className="product-card sg-product-card">
   <div className="card-image sg-card-image">
    <Link href={href} className="sg-card-image-link" aria-label={"Découvrir "+product.name}>
