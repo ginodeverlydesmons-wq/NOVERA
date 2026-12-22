@@ -6,7 +6,7 @@ import ProductCard from "../components/ProductCard";
 import { useProducts } from "../hooks/useProducts";
 
 const categories = [
-  { name: "Montres", label: "01 / HAUTE HORLOGERIE", image: "https://images.unsplash.com/photo-1749847259324-656099d97985?auto=format&fit=crop&w=1400&q=85", note: "L’art du mécanisme" },
+  { name: "Montres", label: "01 / HAUTE HORLOGERIE", image: "https://images.unsplash.com/photo-1793247804636-4f57bdb02abe?auto=format&fit=crop&w=1400&q=85", note: "L’art du mécanisme" },
   { name: "Parfums", label: "02 / SIGNATURES OLFACTIVES", image: "https://images.unsplash.com/photo-1723391962154-8a2b6299bc09?auto=format&fit=crop&w=1400&q=85", note: "L’empreinte invisible" },
   { name: "Détails SG", label: "03 / L’EXIGENCE DU DÉTAIL", image: "https://images.unsplash.com/photo-1544006593-1a0b9255782d?auto=format&fit=crop&w=1400&q=85", note: "La signature de la maison" }
 ];
@@ -26,7 +26,7 @@ export default function Home() {
             <div className="sg-hero-edition"><span>COLLECTION</span><b>01 — SIGNATURE</b><span>LE TEMPS, EN SIGNATURE.</span></div>
           </div>
           <div className="shop-hero-photo sg-hero-image">
-            <img src="https://images.unsplash.com/photo-1749847259324-656099d97985?auto=format&fit=crop&w=1800&q=90" alt="Détail d’une montre squelette dorée" />
+            <img src="https://images.unsplash.com/photo-1781942213994-10c1af0dbd49?auto=format&fit=crop&w=1600&q=85" alt="Détail d’une montre squelette dorée" />
             <div className="sg-image-corner"><b>SG</b><span>SILVER GENERATION</span></div>
             <div className="hero-photo-tag"><b>SG / 001</b><span>THE ART OF TIME</span></div>
           </div>
