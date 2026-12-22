@@ -6,7 +6,7 @@ import CookieBanner from "../components/CookieBanner";
 
 export const metadata = {
   title: { default: "SG — Silver Generation", template: "%s | SG" },
-  description: "Silver Generation : mode, parfums, montres et accessoires sélectionnés avec soin.",
+  description: "Silver Generation : maison horlogère indépendante, montres de caractère et signatures olfactives.",
   metadataBase: new URL("https://ginodeverlydesmons-wq.github.io/NOVERA/")
 };
 
