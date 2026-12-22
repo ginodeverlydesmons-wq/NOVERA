@@ -493,3 +493,39 @@ body{background:#11100f;color:#f2eee6}
 @keyframes sg-toast-in{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(max-width:520px){.sg-cart-toast{right:12px;bottom:14px;grid-template-columns:36px minmax(0,1fr) auto 22px;gap:9px;padding:13px 11px}.sg-cart-toast-check{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){.sg-cart-toast{animation:none}}
+
+
+/* SG — reflet champagne sur les boutons d'ajout au panier */
+.sg-card-add,.sg-product-add{
+ position:relative;isolation:isolate;overflow:hidden;
+ transition:transform .28s ease,box-shadow .28s ease,background-color .28s ease;
+}
+.sg-card-add:before,.sg-product-add:before{
+ content:"";position:absolute;z-index:0;top:-60%;left:-75%;width:42%;height:220%;
+ background:linear-gradient(105deg,transparent 0%,rgba(255,244,218,.08) 28%,rgba(255,239,199,.82) 50%,rgba(255,244,218,.12) 72%,transparent 100%);
+ transform:translateX(-230%) rotate(14deg);
+ animation:sg-button-shimmer 4.8s ease-in-out infinite;
+ pointer-events:none;
+}
+.sg-card-add>* ,.sg-product-add>*{position:relative;z-index:1}
+.sg-card-add:hover,.sg-product-add:hover{
+ transform:translateY(-2px);
+ box-shadow:0 8px 26px rgba(190,148,83,.24),0 0 0 1px rgba(218,184,126,.25);
+}
+.sg-card-add:hover:before,.sg-product-add:hover:before{
+ animation:sg-button-shimmer-hover  .9s ease-out 1;
+}
+@keyframes sg-button-shimmer{
+ 0%,68%{transform:translateX(-230%) rotate(14deg);opacity:0}
+ 74%{opacity:1}
+ 92%,100%{transform:translateX(470%) rotate(14deg);opacity:0}
+}
+@keyframes sg-button-shimmer-hover{
+ from{transform:translateX(-230%) rotate(14deg);opacity:0}
+ 20%{opacity:1}
+ to{transform:translateX(470%) rotate(14deg);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+ .sg-card-add:before,.sg-product-add:before{animation:none}
+ .sg-card-add:hover,.sg-product-add:hover{transform:none}
+}
