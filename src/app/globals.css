@@ -563,3 +563,33 @@ body { background:#f4f1eb; color:#171615; }
  .sg-featured .shop-section { padding-top:58px; padding-bottom:65px; }
  .sg-manifesto-mark { margin-top:24px; font-size:88px; }
 }
+
+
+/* SG cart confirmation and installable app */
+.header-actions { display:flex; align-items:center; gap:18px; }
+.sg-install-wrap { position:relative; display:inline-flex; flex-direction:column; align-items:flex-start; }
+.sg-install-button { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:44px; padding:0 15px; border:1px solid #b18a4d; background:#b18a4d; color:#090909; font-size:9px; font-weight:800; letter-spacing:.09em; text-transform:uppercase; transition:background .2s, color .2s; }
+.sg-install-button:hover { background:#d0b27e; }
+.sg-install-compact { min-height:36px; padding:0 10px; font-size:8px; white-space:nowrap; }
+.sg-install-help { position:absolute; z-index:80; top:calc(100% + 10px); right:0; width:min(290px, calc(100vw - 38px)); padding:14px 16px; background:#171512; border:1px solid #b18a4d; color:#f4f1eb; box-shadow:0 12px 35px #0003; font-size:11px; line-height:1.7; }
+.sg-install-help strong { color:#d5b77f; }
+.sg-install-done { color:#98764a; font-size:11px; }
+.sg-cart-toast { position:fixed; z-index:100; right:22px; bottom:22px; display:flex; align-items:center; gap:12px; width:min(410px, calc(100vw - 28px)); padding:15px 16px; background:#11100e; color:#f4f1eb; border:1px solid #b18a4d; box-shadow:0 15px 45px #0003; animation:sgToastIn .25s ease-out; }
+.sg-cart-toast-check { display:grid; place-items:center; flex:0 0 28px; width:28px; height:28px; border-radius:50%; background:#b18a4d; color:#090909; font-weight:900; }
+.sg-cart-toast-copy { display:flex; flex:1; min-width:0; flex-direction:column; gap:4px; }
+.sg-cart-toast-copy strong { font:15px Georgia,serif; color:#d8bd8c; }
+.sg-cart-toast-copy small { overflow:hidden; color:#c8c0b4; font-size:10px; text-overflow:ellipsis; white-space:nowrap; }
+.sg-cart-toast > a { color:#f4f1eb; font-size:9px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; text-decoration:underline; text-underline-offset:4px; white-space:nowrap; }
+.sg-cart-toast > button { align-self:flex-start; border:0; background:transparent; color:#bdb5a8; font-size:20px; line-height:1; }
+@keyframes sgToastIn { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:700px) {
+  .header-actions { gap:8px; }
+  .sg-install-compact { width:38px; min-width:38px; height:38px; padding:0; }
+  .sg-install-compact span { display:none; }
+  .mobile-nav .sg-install-wrap { margin-top:17px; }
+  .mobile-nav .sg-install-button { width:100%; min-height:48px; }
+  .mobile-nav .sg-install-help { position:static; width:100%; margin-top:8px; }
+  .sg-cart-toast { right:14px; bottom:14px; gap:9px; padding:13px 12px; }
+  .sg-cart-toast-copy strong { font-size:14px; }
+  .sg-cart-toast > a { font-size:8px; }
+}
