@@ -13,14 +13,18 @@ export function useProducts() {
     supabase.from("products").select("*").eq("published", true).order("created_at", { ascending: false })
       .then(({ data, error }) => {
         if (!active) return;
-        // Keep the SG catalogue visible until real products have been published from the admin area.
         if (!error && Array.isArray(data) && data.length > 0) {
-          setProducts(data.map((p) => ({
-            ...p,
-            image: p.image_url,
-            sizes: p.sizes || [],
-            price: Number(p.price),
-          })));
+          setProducts(data.map((p) => {
+            const fallback = demoProducts.find((item) => item.slug === p.slug);
+            return {
+              ...p,
+              image: fallback?.image || p.image_url,
+              gallery: fallback?.gallery || [p.image_url].filter(Boolean),
+              details: fallback?.details || [],
+              sizes: p.sizes || [],
+              price: Number(p.price),
+            };
+          }));
         } else {
           setProducts(demoProducts);
         }
