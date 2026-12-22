@@ -523,3 +523,43 @@ body { background:#f4f1eb; color:#171615; }
  .shop-hero-copy h1 { font-size:clamp(43px,12vw,61px); }
  .benefits-inner { background:#b18a4d; }
 }
+
+
+/* SG homepage — maison horlogère, éditorial noir & or */
+.sg-home-hero { position:relative; isolation:isolate; background:radial-gradient(ellipse at 75% 45%,#29251e 0%,#11100e 52%,#090909 100%); }
+.sg-home-hero:after { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.17; background-image:linear-gradient(90deg,transparent 49.9%,rgba(199,164,106,.18) 50%,transparent 50.1%),linear-gradient(rgba(199,164,106,.1) 1px,transparent 1px); background-size:100% 100%,100% 72px; mask-image:linear-gradient(90deg,black,transparent 85%); }
+.sg-home-hero .shop-hero-grid { min-height:600px; grid-template-columns:.92fr 1.08fr; gap:6%; }
+.sg-home-hero .shop-hero-copy { padding-left:0; }
+.sg-hero-monogram { margin:27px 0 7px; color:#c7a46a; font-family:Georgia,serif; font-size:clamp(34px,4vw,54px); line-height:1; letter-spacing:.12em; }
+.sg-home-hero .shop-hero-copy h1 { margin-top:12px; font-size:clamp(43px,5.6vw,76px); }
+.sg-home-hero .shop-hero-copy h1 span { -webkit-text-stroke-color:#c7a46a; }
+.sg-home-hero .shop-hero-photo { height:540px; border:1px solid rgba(199,164,106,.45); box-shadow:22px 22px 0 rgba(199,164,106,.07); }
+.sg-home-hero .shop-hero-photo img { object-position:center; }
+.sg-image-corner { position:absolute; top:18px; left:18px; display:flex; flex-direction:column; gap:5px; padding:11px 13px; color:#f5f0e7; background:rgba(8,8,8,.78); border:1px solid rgba(199,164,106,.65); }
+.sg-image-corner b { color:#c7a46a; font:26px/1 Georgia,serif; letter-spacing:.1em; }
+.sg-image-corner span { font-size:7px; letter-spacing:.2em; }
+.sg-hero-edition { display:flex; flex-wrap:wrap; gap:8px 17px; align-items:center; margin-top:38px; padding-top:14px; border-top:1px solid #494033; color:#a99c88; font-size:7px; letter-spacing:.16em; }
+.sg-hero-edition b { color:#d5bd94; font-weight:600; }
+.sg-hero-edition span:last-child { margin-left:auto; }
+.sg-collections { padding-top:100px; padding-bottom:105px; }
+.sg-category-tile { position:relative; }
+.sg-category-tile > img { border:1px solid #d5c9b4; }
+.sg-category-tile > p { margin-top:9px; color:#82745f; font:italic 12px Georgia,serif; }
+.sg-featured .shop-section { padding-top:90px; padding-bottom:100px; }
+.sg-manifesto { position:relative; overflow:hidden; }
+.sg-manifesto:before { content:""; position:absolute; width:420px; height:420px; right:-130px; top:-150px; border:1px solid rgba(199,164,106,.2); border-radius:50%; box-shadow:0 0 0 35px rgba(199,164,106,.025),0 0 0 75px rgba(199,164,106,.02); }
+.sg-manifesto-mark { margin-top:32px; color:#c7a46a; font:clamp(76px,12vw,145px)/.8 Georgia,serif; letter-spacing:.06em; }
+.sg-manifesto .dark-promo-inner { position:relative; }
+.sg-manifesto .dark-promo-inner p { max-width:490px; }
+.sg-newsletter { border-top:1px solid #d9cdb9; }
+@media(max-width:700px) {
+ .sg-home-hero .shop-hero-grid { gap:25px; }
+ .sg-hero-monogram { margin-top:22px; font-size:36px; }
+ .sg-home-hero .shop-hero-copy h1 { font-size:clamp(40px,11.4vw,56px); }
+ .sg-home-hero .shop-hero-photo { height:min(112vw,390px); box-shadow:9px 9px 0 rgba(199,164,106,.08); }
+ .sg-hero-edition { margin-top:24px; }
+ .sg-hero-edition span:last-child { margin-left:0; width:100%; }
+ .sg-collections { padding-top:60px; padding-bottom:65px; }
+ .sg-featured .shop-section { padding-top:58px; padding-bottom:65px; }
+ .sg-manifesto-mark { margin-top:24px; font-size:88px; }
+}
