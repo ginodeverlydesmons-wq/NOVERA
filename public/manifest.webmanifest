@@ -1,0 +1,15 @@
+{
+  "id": "/NOVERA/",
+  "name": "SG — Silver Generation",
+  "short_name": "SG",
+  "description": "La boutique officielle Silver Generation.",
+  "lang": "fr-FR",
+  "start_url": "/NOVERA/",
+  "scope": "/NOVERA/",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "icons": [
+    { "src": "/NOVERA/sg-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
