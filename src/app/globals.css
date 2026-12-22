@@ -529,3 +529,31 @@ body{background:#11100f;color:#f2eee6}
  .sg-card-add:before,.sg-product-add:before{animation:none}
  .sg-card-add:hover,.sg-product-add:hover{transform:none}
 }
+
+
+/* SG SIGNATURE DETAILS — marquee, favourites, cursor, progress and back-to-top */
+.sg-monogram{position:relative;animation:sg-logo-breathe 5s ease-in-out infinite}
+.sg-monogram:after{content:"";position:absolute;inset:-5px -9px;background:linear-gradient(110deg,transparent 35%,rgba(207,170,108,.85) 50%,transparent 65%);transform:translateX(-130%);animation:sg-logo-shine 6s ease-in-out infinite;pointer-events:none}
+.sg-marquee{overflow:hidden;background:#171411;border-top:1px solid #443725;border-bottom:1px solid #443725;color:#d7b77f}
+.sg-marquee-track{display:flex;width:max-content;animation:sg-marquee-run 34s linear infinite}
+.sg-marquee-track span{display:flex;align-items:center;gap:28px;padding:12px 28px;white-space:nowrap;font-size:8px;letter-spacing:.22em}
+.sg-marquee-track i{font-style:normal;color:#f1d8a8;font-size:11px}
+.sg-marquee:hover .sg-marquee-track{animation-play-state:paused}
+.sg-card-image{position:relative}
+.sg-card-image img{transform:scale(1);transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .7s}
+.sg-product-card:hover .sg-card-image img{transform:scale(1.085);filter:brightness(.96) contrast(1.06)}
+.sg-card-favorite{position:absolute;z-index:3;top:14px;left:14px;width:39px;height:39px;display:grid;place-items:center;border:1px solid rgba(208,177,128,.55);border-radius:50%;background:rgba(22,19,16,.88);color:#e2c28e;backdrop-filter:blur(8px);transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+.sg-card-favorite:hover{transform:scale(1.1);box-shadow:0 0 20px #c5a16b55}
+.sg-card-favorite.is-active{background:#c5a16b;color:#17130e;animation:sg-heart-pop .35s ease}
+.sg-scroll-progress{position:fixed;z-index:10001;top:0;left:0;width:0;height:2px;background:linear-gradient(90deg,#8e6d3e,#f0d7a8,#a57e48);box-shadow:0 0 9px #d6b77d;pointer-events:none}
+.sg-cursor-glow{position:fixed;z-index:10000;top:0;left:0;width:22px;height:22px;margin:-11px 0 0 -11px;border:1px solid rgba(222,185,121,.7);border-radius:50%;opacity:0;pointer-events:none;mix-blend-mode:screen;transition:opacity .25s}
+.sg-cursor-glow:after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px;border-radius:50%;background:#e8c78f;box-shadow:0 0 12px 4px #d7ad6c66}
+.sg-back-top{position:fixed;z-index:90;right:25px;bottom:28px;width:46px;height:46px;display:grid;place-items:center;border:1px solid #a98756;border-radius:50%;background:#1c1915;color:#e3c18a;box-shadow:0 8px 28px #0007;animation:sg-backtop-in .3s ease both;transition:transform .2s,background .2s}
+.sg-back-top:hover{transform:translateY(-4px);background:#c5a16b;color:#17130e}
+@keyframes sg-marquee-run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes sg-logo-breathe{0%,100%{text-shadow:0 0 0 #d9b47700}50%{text-shadow:0 0 16px #d9b47744}}
+@keyframes sg-logo-shine{0%,72%{transform:translateX(-130%);opacity:0}78%{opacity:1}95%,100%{transform:translateX(130%);opacity:0}}
+@keyframes sg-heart-pop{0%{transform:scale(.8)}65%{transform:scale(1.16)}100%{transform:scale(1)}}
+@keyframes sg-backtop-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.sg-cursor-glow{display:none}.sg-marquee-track span{padding-block:10px;font-size:7px}.sg-back-top{right:14px;bottom:18px;width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){.sg-monogram,.sg-monogram:after,.sg-marquee-track{animation:none!important}.sg-cursor-glow{display:none}.sg-card-favorite.is-active{animation:none}}
