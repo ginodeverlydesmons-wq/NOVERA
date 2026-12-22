@@ -7,8 +7,10 @@ export const products = [
     price: 189.90,
     color: "Acier, noir et or",
     sizes: ["Unique"],
-    image: "/NOVERA/images/sg-montre-squelette-noir-or.jpg",
-    description: "Une montre squelette au cadran ouvert, pensée pour mettre en valeur les rouages et les finitions dorées."
+    image: "https://images.unsplash.com/photo-1781942213994-10c1af0dbd49?auto=format&fit=crop&w=1400&q=85",
+    gallery: ["https://images.unsplash.com/photo-1781942213994-10c1af0dbd49?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1793247804636-4f57bdb02abe?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1577594222656-e563245933a2?auto=format&fit=crop&w=1400&q=85"],
+    description: "Une silhouette horlogère inspirée des montres squelettes, où les rouages deviennent le cœur du spectacle. Le contraste du noir et des accents dorés signe une allure affirmée.",
+    details: ["Style squelette à mécanisme apparent", "Palette noir profond et accents dorés", "Boîtier rond au caractère horloger", "Bracelet et finitions à confirmer sur le modèle final"]
   },
   {
     id: "sg-automatic-02",
@@ -16,10 +18,12 @@ export const products = [
     name: "SG Skeleton — Acier & Or",
     category: "Montres",
     price: 219.90,
-    color: "Acier et noir",
+    color: "Acier et or",
     sizes: ["Unique"],
-    image: "/NOVERA/images/sg-montre-skeleton-acier-or.jpg",
-    description: "Une silhouette horlogère élégante avec bracelet acier et cadran travaillé."
+    image: "https://images.unsplash.com/photo-1793247804636-4f57bdb02abe?auto=format&fit=crop&w=1400&q=85",
+    gallery: ["https://images.unsplash.com/photo-1793247804636-4f57bdb02abe?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1634140704051-58a787556cd1?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1781942213994-10c1af0dbd49?auto=format&fit=crop&w=1400&q=85"],
+    description: "Une interprétation lumineuse de l'univers SG : une architecture de cadran ouverte, des reflets métalliques et une présence élégante au poignet.",
+    details: ["Style squelette et détails mécaniques visibles", "Finition visuelle acier et accents dorés", "Cadran travaillé", "Type de mouvement et matériaux exacts à confirmer"]
   },
   {
     id: "sg-royal-03",
@@ -29,8 +33,10 @@ export const products = [
     price: 249.90,
     color: "Or et cristaux",
     sizes: ["Unique"],
-    image: "/NOVERA/images/sg-montre-cristaux.jpg",
-    description: "Une montre de caractère aux détails lumineux et aux accents dorés."
+    image: "https://images.unsplash.com/photo-1577594222656-e563245933a2?auto=format&fit=crop&w=1400&q=85",
+    gallery: ["https://images.unsplash.com/photo-1577594222656-e563245933a2?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1781942213994-10c1af0dbd49?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1634140704051-58a787556cd1?auto=format&fit=crop&w=1400&q=85"],
+    description: "Une pièce d'allure joaillière, imaginée autour de reflets lumineux, d'accents dorés et d'un cadran qui attire le regard.",
+    details: ["Style habillé aux accents joailliers", "Palette or et reflets lumineux", "Détails décoratifs inspirés des cristaux", "Nature et nombre des pierres à confirmer"]
   },
   {
     id: "sg-classic-04",
@@ -40,8 +46,10 @@ export const products = [
     price: 169.90,
     color: "Noir et or",
     sizes: ["Unique"],
-    image: "/NOVERA/images/sg-montre-squelette-noir-or.jpg",
-    description: "Une montre habillée sur bracelet noir, avec une présence sobre et raffinée."
+    image: "https://images.unsplash.com/photo-1634140704051-58a787556cd1?auto=format&fit=crop&w=1400&q=85",
+    gallery: ["https://images.unsplash.com/photo-1634140704051-58a787556cd1?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1793247804636-4f57bdb02abe?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1577594222656-e563245933a2?auto=format&fit=crop&w=1400&q=85"],
+    description: "Une montre à l'esthétique sobre et élégante, portée par le contraste du noir et des détails dorés.",
+    details: ["Design noir et or", "Silhouette classique et élégante", "Détails de cadran mis en valeur", "Dimensions et matériaux à confirmer"]
   },
   {
     id: "sg-parfum-prestige",
@@ -51,8 +59,10 @@ export const products = [
     price: 69.90,
     color: "Noir et or",
     sizes: ["100 ml"],
-    image: "/NOVERA/images/sg-parfum-prestige.jpg",
-    description: "Une fragrance SG présentée dans un flacon sombre aux finitions dorées."
+    image: "https://images.unsplash.com/photo-1774682060959-efe13b7a12b9?auto=format&fit=crop&w=1400&q=85",
+    gallery: ["https://images.unsplash.com/photo-1774682060959-efe13b7a12b9?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1774682060992-46c7e9f2e50b?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1743309043742-9b4976a16478?auto=format&fit=crop&w=1400&q=85"],
+    description: "Une signature olfactive présentée dans un univers sombre et raffiné. Le flacon devient un objet de décoration, entre transparence du verre et lumière maîtrisée.",
+    details: ["Univers visuel noir et or", "Présentation en flacon de verre", "Contenance affichée : 100 ml — à confirmer avant commercialisation", "Notes olfactives et composition à renseigner"]
   },
   {
     id: "sg-parfum-eclat",
@@ -62,7 +72,9 @@ export const products = [
     price: 74.90,
     color: "Ambre et noir",
     sizes: ["100 ml"],
-    image: "/NOVERA/images/sg-parfum-eclat-imperial.jpg",
-    description: "Une création parfumée à l'allure élégante, dans un flacon aux lignes sculptées."
+    image: "https://images.unsplash.com/photo-1743309043742-9b4976a16478?auto=format&fit=crop&w=1400&q=85",
+    gallery: ["https://images.unsplash.com/photo-1743309043742-9b4976a16478?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1774682060959-efe13b7a12b9?auto=format&fit=crop&w=1400&q=85", "https://images.unsplash.com/photo-1774682060992-46c7e9f2e50b?auto=format&fit=crop&w=1400&q=85"],
+    description: "Une présentation chaleureuse et sophistiquée, inspirée des nuances ambrées et des matières naturelles.",
+    details: ["Univers visuel ambré et sombre", "Flacon de verre au style épuré", "Contenance affichée : 100 ml — à confirmer avant commercialisation", "Notes olfactives et composition à renseigner"]
   }
 ];
