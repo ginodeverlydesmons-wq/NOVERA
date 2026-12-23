@@ -596,3 +596,94 @@ body{background:#11100f;color:#f2eee6}
  100%{opacity:0;transform:translate(calc(-50% + var(--particle-drift-x)),calc(-50% + var(--particle-drift-y))) scale(.12)}
 }
 @media(prefers-reduced-motion:reduce){.sg-cursor-particle{display:none}}
+
+
+/* SG — mobile maison de luxe : rythme éditorial, grandes images, respiration */
+@media(max-width:760px){
+ html{scroll-padding-top:88px}
+ .container{width:calc(100% - 38px)}
+ .announcement{min-height:36px;padding:10px 12px;font-size:8px;letter-spacing:.14em;gap:12px}
+ .header-inner{min-height:82px;gap:12px}
+ .sg-monogram{font-size:45px}
+ .header-actions{gap:14px}
+ .mobile-menu{width:44px;height:44px}
+ .sg-luxe-hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:38px;padding-top:68px;padding-bottom:72px}
+ .sg-luxe-hero-copy{padding:0}
+ .sg-hero-index{margin:0 0 25px;font-size:9px}
+ .sg-luxe-hero h1{font-size:clamp(54px,13vw,76px);line-height:1.02;letter-spacing:-.045em}
+ .sg-hero-description{font-size:15px;line-height:2;margin-top:24px;max-width:100%}
+ .sg-hero-actions{align-items:flex-start;flex-direction:column;gap:22px;margin-top:30px}
+ .sg-button,.btn{min-height:58px;padding-inline:25px;font-size:10px}
+ .sg-hero-foot{margin-top:42px;padding-top:17px;font-size:8px}
+ .sg-luxe-hero-visual{height:118vw;max-height:590px;min-height:390px;padding:10px;margin-right:10px}
+ .sg-luxe-hero-visual:before{inset:22px -10px -12px 20px}
+ .sg-hero-photo-note{left:18px;bottom:18px;padding:15px 17px}
+ .sg-hero-photo-note b{font-size:25px}
+ .sg-hero-side-note{right:-22px;top:24px;font-size:6px}
+ .sg-service-strip .container{min-height:76px;justify-content:flex-start;overflow-x:auto;gap:25px}
+ .sg-service-strip span{font-size:8px}
+ .sg-category-section{padding-top:105px;padding-bottom:110px}
+ .sg-section-intro{display:block;margin-bottom:38px}
+ .sg-section-intro h2,.sg-maison-copy h2{font-size:48px;line-height:1.08;margin-top:17px}
+ .sg-section-intro>p{font-size:13px;line-height:2;margin-top:20px}
+ .sg-category-grid{grid-template-columns:1fr;gap:42px}
+ .sg-category-image{height:118vw;max-height:570px;min-height:370px}
+ .sg-category-image>span{top:18px;left:18px;font-size:9px}
+ .sg-category-image>b{right:17px;bottom:17px;width:50px;height:50px}
+ .sg-category-meta{margin-top:17px;font-size:8px}
+ .sg-category-card h3{font-size:34px;margin-top:12px}
+ .sg-selection-section{padding:100px 0 110px}
+ .product-grid,.sg-boutique-grid,.sg-favorites-grid{grid-template-columns:1fr;gap:52px}
+ .sg-card-image,.card-image{aspect-ratio:1/1.12}
+ .sg-card-copy{margin-top:20px;gap:14px}
+ .sg-card-copy h3{font-size:27px}
+ .sg-card-copy strong{font-size:13px}
+ .sg-card-description{font-size:12px;line-height:1.9;margin-top:12px}
+ .sg-card-add{min-height:54px;margin-top:20px;font-size:9px}
+ .sg-maison-section{padding:105px 0}
+ .sg-maison-grid{grid-template-columns:1fr;gap:38px}
+ .sg-maison-image{height:115vw;max-height:560px;min-height:360px;padding:9px}
+ .sg-maison-copy{padding:0}
+ .sg-maison-number{font-size:76px;margin:30px 0 18px}
+ .sg-maison-copy>p:not(.sg-kicker):not(.sg-maison-number){font-size:14px;line-height:2;margin-bottom:28px}
+ .sg-newsletter{margin:65px 19px 75px!important;padding:34px 25px!important;gap:30px}
+ .sg-newsletter h2{font-size:43px;line-height:1.1}
+ .sg-newsletter>div>p:last-child{font-size:13px;line-height:1.9}
+ .sg-shop-intro{padding:78px 0 55px}
+ .sg-shop-intro h1{font-size:clamp(53px,13vw,72px);line-height:1.03;margin-top:25px}
+ .sg-shop-intro>div>p:not(.sg-kicker){font-size:14px;line-height:1.9}
+ .sg-shop-intro-foot{margin-top:42px;font-size:8px}
+ .sg-catalogue{padding-top:78px!important;padding-bottom:110px!important}
+ .sg-catalogue-heading h2{font-size:49px;line-height:1.08}
+ .sg-catalogue-heading>p{font-size:13px;line-height:1.9}
+ .sg-catalogue-tools{gap:13px;margin:30px 0 22px;padding:20px 0}
+ .sg-search,.sg-filter{min-height:54px;padding-inline:16px}
+ .sg-search input,.sg-filter select{font-size:13px}
+ .sg-results-line{font-size:9px;margin-bottom:25px}
+ .sg-boutique-grid{gap:48px}
+ .sg-product-info h1{font-size:49px;line-height:1.08}
+ .sg-product-description{font-size:14px;line-height:2}
+ .sg-product-add{min-height:60px;font-size:10px}
+ .sg-faq-page{padding:85px 0 110px}
+ .sg-faq-page h1{font-size:52px;line-height:1.08}
+ .sg-faq-list{margin-top:48px}
+ .sg-faq-list details{padding:28px 0}
+ .sg-faq-list summary{font-size:20px;line-height:1.45}
+ .sg-faq-list details p{font-size:13px;line-height:2;padding:16px 0 0 30px}
+ .footer-main{gap:42px 22px;padding-top:55px;padding-bottom:55px}
+ .footer-bottom{padding:22px 0;font-size:8px;line-height:1.8}
+ .sg-cart-heading{padding:70px 0}
+ .sg-cart-content{padding-top:45px!important}
+ .sg-cart-item{gap:17px;padding:21px 0}
+ .sg-cart-image{height:138px}
+ .sg-cart-summary{padding:26px}
+}
+@media(max-width:420px){
+ .container{width:calc(100% - 32px)}
+ .sg-luxe-hero-grid{padding-top:58px}
+ .sg-luxe-hero h1{font-size:53px}
+ .sg-luxe-hero-visual{min-height:350px}
+ .sg-category-image{min-height:340px}
+ .sg-section-intro h2,.sg-maison-copy h2{font-size:44px}
+ .sg-card-copy h3{font-size:25px}
+}
