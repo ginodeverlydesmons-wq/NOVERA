@@ -24,12 +24,14 @@ export default function Home() {
         </div>
         <div className="sg-luxe-hero-visual">
           <img src="https://images.unsplash.com/photo-1781942213994-10c1af0dbd49?auto=format&fit=crop&w=1800&q=90" alt="Montre de caractère, détail du cadran"/>
+          <div className="sg-tech-overlay" aria-hidden="true"><span className="sg-tech-cross sg-tech-cross-a">+</span><span className="sg-tech-cross sg-tech-cross-b">+</span><span className="sg-tech-readout">SG / ATELIER 01<br/>PRECISION • FORM • DETAIL</span><span className="sg-tech-ring"><i/><b>SG</b></span><span className="sg-tech-scale">01 — 12 — 24 — 36 — 48</span></div>
           <div className="sg-hero-photo-note"><span>LA MAISON SG</span><b>Le sens du détail.</b></div>
           <span className="sg-hero-side-note">SILVER GENERATION · 2026</span>
         </div>
       </div>
     </section>
 
+    <div className="sg-tech-spec-rail"><div className="container"><div><small>MAISON / REF.</small><b>SG—001</b><span>IDENTITÉ VISUELLE</span></div><div><small>UNIVERS</small><b>HORLOGERIE</b><span>FRAGRANCES</span></div><div><small>ÉDITION</small><b>2026</b><span>COLLECTION FONDATRICE</span></div><div><small>ORIGINE</small><b>FRANCE</b><span>UNIVERS SG</span></div></div></div>
     <div className="sg-service-strip"><div className="container"><span><Truck size={16}/> LIVRAISON OFFERTE DÈS 60 €</span><i/><span><RotateCcw size={16}/> RETOURS SOUS 14 JOURS*</span><i/><span><ShieldCheck size={16}/> EXPÉRIENCE SG</span></div></div>
 
     <section className="container sg-category-section">
