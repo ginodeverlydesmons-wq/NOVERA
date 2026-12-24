@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Plus, Heart } from "lucide-react";
 import { useCart } from "./CartProvider";
-import WatchClock from "./WatchClock";
 export default function ProductCard({product}) {
  const {add,toggleFavorite,isFavorite}=useCart();
  const favorite=isFavorite(product);
@@ -11,7 +10,7 @@ export default function ProductCard({product}) {
   <div className="card-image sg-card-image">
    <Link href={href} className="sg-card-image-link" aria-label={"Découvrir "+product.name}>
     <img src={product.image||product.image_url} alt={product.name} loading="lazy"/>
-    <span className="sg-card-brand">SILVER GENERATION</span>{product.category === "Montres" && <WatchClock/>}<span className="sg-card-open"><ArrowUpRight size={19}/></span>
+    <span className="sg-card-brand">SILVER GENERATION</span><span className="sg-card-open"><ArrowUpRight size={19}/></span>
    </Link>
    <button type="button" className={"sg-card-favorite"+(favorite?" is-active":"")} aria-label={favorite?"Retirer des favoris":"Ajouter aux favoris"} aria-pressed={favorite} onClick={()=>toggleFavorite(product)}><Heart size={17} fill={favorite?"currentColor":"none"}/></button>
   </div>
