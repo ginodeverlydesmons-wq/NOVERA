@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import { useProducts } from "../../../hooks/useProducts";
 import { useCart } from "../../../components/CartProvider";
+import WatchClock from "../../../components/WatchClock";
 
 export default function ProductClient({ slug }) {
   const { products, loading } = useProducts();
@@ -26,7 +27,7 @@ export default function ProductClient({ slug }) {
       <div className="sg-product-gallery">
         <div className="sg-product-main-image">
           <img src={gallery[selectedImage] || product.image || product.image_url} alt={product.name + " — visuel " + (selectedImage + 1)}/>
-          <span className="sg-product-image-mark">SG · SILVER GENERATION</span>
+          {product.category === "Montres" && <WatchClock/>}<span className="sg-product-image-mark">SG · SILVER GENERATION</span>
           <span className="sg-product-image-count">{String(selectedImage+1).padStart(2,"0")} / {String(gallery.length).padStart(2,"0")}</span>
         </div>
         {gallery.length > 1 && <div className="sg-product-thumbnails">{gallery.map((src,index)=><button key={src} type="button" onClick={()=>setSelectedImage(index)} aria-label={"Voir le visuel "+(index+1)} className={selectedImage===index?"active":""}><img src={src} alt={product.name+" — miniature "+(index+1)}/></button>)}</div>}
