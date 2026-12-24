@@ -801,3 +801,64 @@ body{background:#11110f;color:#eee7da}
  .sg-maison-section{background:#11110f}
 }
 @media(prefers-reduced-motion:reduce){.sg-tech-ring{animation:none}}
+
+
+/* SG — grille produits aérée sur mobile + horloges réellement synchronisées */
+.sg-live-clock{
+ position:absolute;z-index:4;right:16px;bottom:16px;
+ display:flex;flex-direction:column;align-items:center;gap:5px;
+ padding:9px 8px 7px;background:rgba(12,11,9,.88);
+ border:1px solid rgba(216,184,127,.58);backdrop-filter:blur(8px);
+ color:#f1dfbd;pointer-events:none;box-shadow:0 5px 22px #0006;
+}
+.sg-live-clock-face{
+ position:relative;width:52px;height:52px;display:block;
+ border:1px solid #d5b77f;border-radius:50%;
+ background:radial-gradient(circle,#282117 0 58%,#100f0d 60% 100%);
+ box-shadow:inset 0 0 0 3px #8f7046,0 0 12px #c6a36d22;
+}
+.sg-live-clock-face i{
+ position:absolute;left:calc(50% - 1px);top:4px;width:2px;height:4px;
+ background:#d8bd8c;transform-origin:1px 22px;
+}
+.sg-clock-hand{position:absolute;left:50%;bottom:50%;display:block;border-radius:3px;transform-origin:50% 100%}
+.sg-clock-hour{width:3px;height:14px;background:#f0dfc0}
+.sg-clock-minute{width:2px;height:19px;background:#d7b77f}
+.sg-clock-second{width:1px;height:21px;background:#e4a96b}
+.sg-live-clock-face em{position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:50%;background:#f2d9a8;transform:translate(-50%,-50%)}
+.sg-live-clock-time{font-size:8px;font-variant-numeric:tabular-nums;letter-spacing:.08em}
+.sg-live-clock small{font-size:5px;letter-spacing:.16em;color:#bda77f}
+.sg-product-main-image .sg-live-clock{right:22px;bottom:22px}
+@media(max-width:760px){
+ .product-grid,.sg-boutique-grid,.sg-favorites-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:34px 15px!important;
+ }
+ .sg-card-image,.card-image{aspect-ratio:4/5!important}
+ .sg-card-copy{display:block;margin-top:13px}
+ .sg-card-copy h3{font-size:clamp(17px,4.7vw,22px);line-height:1.2}
+ .sg-card-copy strong{display:block;padding-top:7px;font-size:12px}
+ .sg-card-copy .eyebrow{font-size:7px;line-height:1.5}
+ .sg-card-description{font-size:10px;line-height:1.65;margin-top:9px}
+ .sg-card-add{min-height:45px;margin-top:13px;padding-inline:10px;font-size:7px;letter-spacing:.08em}
+ .sg-card-add svg{width:13px;height:13px}
+ .sg-card-brand{left:8px;bottom:8px;padding:7px 8px;font-size:6px}
+ .sg-card-favorite{top:8px;left:8px;width:32px;height:32px}
+ .sg-card-favorite svg{width:14px;height:14px}
+ .sg-card-open{right:8px;top:8px;width:30px;height:30px}
+ .sg-live-clock{right:8px;bottom:8px;padding:6px 5px;gap:3px}
+ .sg-live-clock-face{width:40px;height:40px}
+ .sg-live-clock-face i{top:3px;transform-origin:1px 17px}
+ .sg-clock-hour{height:11px}
+ .sg-clock-minute{height:15px}
+ .sg-clock-second{height:16px}
+ .sg-live-clock-time{font-size:7px}
+ .sg-live-clock small{font-size:4px}
+ .sg-catalogue-index{margin-bottom:8px;font-size:7px}
+}
+@media(max-width:380px){
+ .product-grid,.sg-boutique-grid,.sg-favorites-grid{gap:28px 11px!important}
+ .sg-card-copy h3{font-size:17px}
+ .sg-card-description{font-size:9px}
+ .sg-card-add{font-size:6px}
+}
