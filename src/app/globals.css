@@ -862,3 +862,7 @@ body{background:#11110f;color:#eee7da}
  .sg-card-description{font-size:9px}
  .sg-card-add{font-size:6px}
 }
+
+/* Alignement radial des index de cadran */
+.sg-live-clock-face i{left:50%;top:50%;margin-left:-1px;margin-top:-2px;transform-origin:50% 50%}
+@media(max-width:760px){.sg-live-clock-face i{left:50%;top:50%;margin-left:-1px;margin-top:-2px;transform-origin:50% 50%}}
