@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Truck, RotateCcw, ShieldCheck } from "lucide-react";
 import ProductCard from "../components/ProductCard";
-import WatchClock from "../components/WatchClock";
 import { useProducts } from "../hooks/useProducts";
 
 const categories = [
@@ -37,7 +36,7 @@ export default function Home() {
 
     <section className="container sg-category-section">
       <div className="sg-section-intro"><div><p className="sg-kicker"><span/> L’UNIVERS SG</p><h2>Deux univers.<br/><em>Une même signature.</em></h2></div><p>Des objets choisis pour leur allure, leur présence et les détails qui les rendent singuliers.</p></div>
-      <div className="sg-category-grid">{categories.map((category,index)=><Link href="/boutique" className="sg-category-card" key={category.name}><div className="sg-category-image"><img src={category.image} alt={category.name}/>{category.name === "Montres" && <WatchClock/>}<span>0{index+1}</span><b><ArrowUpRight size={20}/></b></div><div className="sg-category-meta"><span>{category.label}</span><span>{category.note}</span></div><h3>{category.name}</h3></Link>)}</div>
+      <div className="sg-category-grid">{categories.map((category,index)=><Link href="/boutique" className="sg-category-card" key={category.name}><div className="sg-category-image"><img src={category.image} alt={category.name}/><span>0{index+1}</span><b><ArrowUpRight size={20}/></b></div><div className="sg-category-meta"><span>{category.label}</span><span>{category.note}</span></div><h3>{category.name}</h3></Link>)}</div>
     </section>
 
     <section className="sg-selection-section" id="selection"><div className="container"><div className="sg-section-intro"><div><p className="sg-kicker"><span/> LA SÉLECTION DE LA MAISON</p><h2>Les pièces <em>à découvrir.</em></h2></div><Link href="/boutique" className="sg-quiet-link">Voir toute la collection <ArrowRight size={15}/></Link></div><div className="product-grid sg-luxe-product-grid">{products.slice(0,4).map(product=><ProductCard key={product.id} product={product}/>)}</div></div></section>
