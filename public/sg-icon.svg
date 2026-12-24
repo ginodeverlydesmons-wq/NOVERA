@@ -1,7 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#090909"/>
-  <rect x="22" y="22" width="468" height="468" fill="none" stroke="#b18a4d" stroke-width="5"/>
-  <text x="256" y="278" text-anchor="middle" fill="#c7a46a" font-family="Georgia,serif" font-size="190" letter-spacing="8">SG</text>
-  <path d="M110 330H402" stroke="#b18a4d" stroke-width="3"/>
-  <text x="256" y="375" text-anchor="middle" fill="#f4f1eb" font-family="Arial,sans-serif" font-size="25" letter-spacing="7">SILVER GENERATION</text>
+<defs>
+ <radialGradient id="bg"><stop stop-color="#292116"/><stop offset="1" stop-color="#080807"/></radialGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f0d7a4"/><stop offset=".48" stop-color="#bd965d"/><stop offset="1" stop-color="#76552d"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="512" height="512" rx="88" fill="url(#bg)"/>
+<rect x="20" y="20" width="472" height="472" rx="64" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<circle cx="256" cy="222" r="151" fill="#100e0b" stroke="url(#gold)" stroke-width="5"/>
+<circle cx="256" cy="222" r="137" fill="none" stroke="#b9955e" stroke-opacity=".48" stroke-width="1.5"/>
+<circle cx="256" cy="222" r="119" fill="none" stroke="#d7bb88" stroke-opacity=".25" stroke-dasharray="2 8"/>
+<g stroke="#d8bd8c" stroke-width="4" stroke-linecap="round">
+ <path d="M256 84v13 M256 347v13 M118 222h13 M381 222h13"/>
+ <path d="M187 103l6 11 M319 330l6 11 M137 153l11 6 M364 285l11 6" stroke-width="2.5" opacity=".8"/>
+</g>
+<g filter="url(#glow)" stroke-linecap="round">
+ <path d="M256 222L207 174" stroke="#f1dfbd" stroke-width="9"/>
+ <path d="M256 222L310 146" stroke="#d5b176" stroke-width="6"/>
+ <path d="M256 222L330 272" stroke="#e4a96d" stroke-width="2.5"/>
+ <circle cx="256" cy="222" r="7" fill="#f3d9a8"/>
+</g>
+<text x="256" y="246" text-anchor="middle" fill="#f4ead8" font-family="Georgia,serif" font-size="104" letter-spacing="-8" opacity=".94">SG</text>
+<path d="M112 405H400" stroke="url(#gold)" stroke-width="2"/>
+<text x="256" y="443" text-anchor="middle" fill="#d7bd91" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">SILVER GENERATION</text>
 </svg>
