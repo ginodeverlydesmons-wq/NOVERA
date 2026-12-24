@@ -17,20 +17,41 @@ export default function AdminPage() {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [ready, setReady] = useState(false);
+  const [authorized, setAuthorized] = useState(false);
 
   useEffect(() => {
     if (!supabase) { setReady(true); return; }
     supabase.auth.getSession().then(({ data }) => { setSession(data.session); setReady(true); });
-    const { data: listener } = supabase.auth.onAuthStateChange((_event, current) => setSession(current));
+    const { data: listener } = supabase.auth.onAuthStateChange((_event, current) => { setSession(current); if (!current) { setAuthorized(false); setItems([]); } });
     return () => listener.subscription.unsubscribe();
   }, []);
+
+  async function verifyAdminAccess() {
+    if (!supabase || !session?.user) { setAuthorized(false); return false; }
+    const { data: adminRow, error: adminError } = await supabase
+      .from("store_admins").select("user_id").eq("user_id", session.user.id).maybeSingle();
+    if (!adminError && adminRow) { setAuthorized(true); return true; }
+    const { data: staffRow, error: staffError } = await supabase
+      .from("staff_members").select("role").eq("user_id", session.user.id).maybeSingle();
+    const allowed = !staffError && ["admin", "product_manager"].includes(staffRow?.role);
+    setAuthorized(allowed);
+    return allowed;
+  }
 
   async function loadProducts() {
     if (!supabase) return;
     const { data, error } = await supabase.from("products").select("*").order("created_at", { ascending:false });
     if (error) setMessage(error.message); else setItems(data || []);
   }
-  useEffect(() => { if (session) loadProducts(); }, [session]);
+  useEffect(() => {
+    let active = true;
+    if (!session) { setAuthorized(false); setItems([]); return () => { active = false; }; }
+    (async () => {
+      const allowed = await verifyAdminAccess();
+      if (active && allowed) await loadProducts();
+    })();
+    return () => { active = false; };
+  }, [session]);
 
   async function signIn(e) {
     e.preventDefault(); setBusy(true); setMessage("");
@@ -49,6 +70,10 @@ export default function AdminPage() {
 
   async function save(e) {
     e.preventDefault(); setBusy(true); setMessage("");
+    if (!(await verifyAdminAccess())) { setBusy(false); setMessage("Accès refusé : rôle administrateur ou gestionnaire de produits requis."); return; }
+    if (photo && (!/^image\/(png|jpeg|webp|gif)$/.test(photo.type) || photo.size > 5 * 1024 * 1024)) {
+      setBusy(false); setMessage("Image refusée : formats PNG, JPEG, WebP ou GIF, 5 Mo maximum."); return;
+    }
     let imageUrl = form.image_url;
     if (photo) {
       const ext = photo.name.split(".").pop();
@@ -73,6 +98,7 @@ export default function AdminPage() {
   }
 
   async function remove(item) {
+    if (!(await verifyAdminAccess())) { setMessage("Accès refusé."); return; }
     if (!window.confirm("Supprimer « " + item.name + " » ?")) return;
     const { error } = await supabase.from("products").delete().eq("id",item.id);
     if (error) setMessage(error.message); else { setMessage("Produit supprimé."); await loadProducts(); }
@@ -81,6 +107,8 @@ export default function AdminPage() {
   if (!ready) return <div className="container admin-shell">Chargement…</div>;
   if (!supabase) return <div className="container admin-shell"><h1>Configuration nécessaire</h1><p>Ajoute l’URL et la clé publique Supabase dans les variables d’environnement de ton hébergement.</p></div>;
   if (!session) return <div className="container admin-shell"><div className="admin-login"><p className="eyebrow">ESPACE PRIVÉ SG</p><h1>Administration.</h1><p>Connecte-toi avec le compte administrateur créé dans Supabase.</p><form onSubmit={signIn}><label>E-mail</label><input type="email" value={email} onChange={e=>setEmail(e.target.value)} required/><label>Mot de passe</label><input type="password" value={password} onChange={e=>setPassword(e.target.value)} required/><button className="btn" disabled={busy}>{busy ? "Connexion…" : "Se connecter"}</button></form>{message && <p className="admin-message">{message}</p>}</div></div>;
+
+  if (!authorized) return <div className="container admin-shell"><div className="admin-login"><p className="eyebrow">SG / ACCÈS RESTREINT</p><h1>Zone privée.</h1><p>Ce compte n’a pas le rôle nécessaire pour gérer le catalogue.</p><button className="admin-outline" onClick={signOut}>Déconnexion</button></div></div>;
 
   return <div className="container admin-shell">
     <div className="admin-top"><div><p className="eyebrow">SG / BACK OFFICE</p><h1>Administration.</h1><p>Gère les produits visibles dans la boutique.</p></div><button className="admin-outline" onClick={signOut}>Déconnexion</button></div>
