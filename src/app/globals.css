@@ -866,3 +866,43 @@ body{background:#11110f;color:#eee7da}
 /* Alignement radial des index de cadran */
 .sg-live-clock-face i{left:50%;top:50%;margin-left:-1px;margin-top:-2px;transform-origin:50% 50%}
 @media(max-width:760px){.sg-live-clock-face i{left:50%;top:50%;margin-left:-1px;margin-top:-2px;transform-origin:50% 50%}}
+
+
+/* SG — catégories compactes et équilibrées sur mobile */
+@media(max-width:760px){
+ .sg-category-section{padding-top:68px!important;padding-bottom:78px!important}
+ .sg-category-section .sg-section-intro{margin-bottom:25px}
+ .sg-category-section .sg-section-intro h2{font-size:39px;line-height:1.08}
+ .sg-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px!important}
+ .sg-category-image{height:clamp(205px,61vw,270px)!important;min-height:0!important;max-height:none!important}
+ .sg-category-image>span{top:10px;left:10px;font-size:8px}
+ .sg-category-image>b{right:9px;bottom:9px;width:35px;height:35px}
+ .sg-category-meta{display:block;margin-top:12px;font-size:6px;line-height:1.6;letter-spacing:.1em}
+ .sg-category-meta span:last-child{display:none}
+ .sg-category-card h3{font-size:25px;margin-top:7px}
+ .sg-watch-hands-layer{width:clamp(56px,18vw,78px);height:clamp(56px,18vw,78px)}
+ .sg-category-image .sg-watch-hands-layer{width:clamp(58px,19vw,82px);height:clamp(58px,19vw,82px)}
+ .product-grid,.sg-boutique-grid,.sg-favorites-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:35px 14px!important}
+ .sg-card-image,.card-image{aspect-ratio:4/5!important}
+ .sg-card-copy{display:block;margin-top:13px}
+ .sg-card-copy h3{font-size:clamp(17px,4.7vw,22px);line-height:1.2}
+ .sg-card-copy strong{display:block;padding-top:7px;font-size:12px}
+ .sg-card-description{font-size:10px;line-height:1.65;margin-top:9px}
+ .sg-card-add{min-height:45px;margin-top:13px;padding-inline:10px;font-size:7px}
+}
+@media(max-width:380px){
+ .sg-category-grid{gap:10px!important}
+ .sg-category-image{height:205px!important}
+ .sg-category-card h3{font-size:22px}
+}
+
+/* Aiguilles superposées au cadran photographié — sans mini-horloge ajoutée */
+.sg-watch-hands-layer{position:absolute;z-index:3;left:50%;top:50%;width:82px;height:82px;transform:translate(-50%,-50%);pointer-events:none;border-radius:50%;mix-blend-mode:screen}
+.sg-watch-hand{position:absolute;left:50%;bottom:50%;display:block;border-radius:4px;transform-origin:50% 100%}
+.sg-watch-hour{width:3px;height:22%;background:#f5e6c6;box-shadow:0 0 3px #d4b77c}
+.sg-watch-minute{width:2px;height:34%;background:#e8d1a2;box-shadow:0 0 4px #d4b77c}
+.sg-watch-second{width:1px;height:40%;background:#e8a96d;box-shadow:0 0 4px #e8a96d}
+.sg-watch-hands-layer>b{position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:50%;background:#f8e6c1;transform:translate(-50%,-50%);box-shadow:0 0 4px #d4b77c}
+.sg-live-clock{display:none!important}
+.sg-card-image-link .sg-watch-hands-layer{left:50%;top:50%}
+.sg-category-image .sg-watch-hands-layer{left:50%;top:50%}
