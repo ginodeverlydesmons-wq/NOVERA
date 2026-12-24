@@ -906,3 +906,37 @@ body{background:#11110f;color:#eee7da}
 .sg-live-clock{display:none!important}
 .sg-card-image-link .sg-watch-hands-layer{left:50%;top:50%}
 .sg-category-image .sg-watch-hands-layer{left:50%;top:50%}
+
+
+/* SG — aiguilles discrètes intégrées au monogramme du logo */
+.sg-monogram{position:relative;display:inline-block}
+.sg-logo-clock{position:absolute;left:53%;top:51%;width:31px;height:31px;transform:translate(-50%,-50%);pointer-events:none;border:1px solid rgba(211,177,119,.42);border-radius:50%;background:rgba(15,13,10,.16);box-shadow:0 0 12px rgba(198,163,109,.13)}
+.sg-logo-hand{position:absolute;left:50%;bottom:50%;display:block;border-radius:3px;transform-origin:50% 100%}
+.sg-logo-hour{width:2px;height:25%;background:#f3dfb8}
+.sg-logo-minute{width:1.5px;height:37%;background:#d9b77d}
+.sg-logo-second{width:1px;height:42%;background:#e8a96d}
+.sg-logo-clock b{position:absolute;left:50%;top:50%;width:3px;height:3px;border-radius:50%;background:#f5dba9;transform:translate(-50%,-50%)}
+.sg-install-dock{display:none}
+.sg-install-button{
+ display:inline-flex;align-items:center;justify-content:center;gap:11px;
+ min-height:43px;padding:0 17px;border:1px solid rgba(205,171,112,.7);
+ border-radius:2px;background:linear-gradient(115deg,#d6b77f,#b38d55);
+ color:#17120b;font-size:8px;font-weight:700;letter-spacing:.13em;
+ text-transform:uppercase;box-shadow:0 5px 18px rgba(198,163,109,.16);
+ transition:transform .2s,box-shadow .2s,filter .2s
+}
+.sg-install-button:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(198,163,109,.25);filter:brightness(1.07)}
+.sg-install-compact{min-height:37px;padding:0 13px;font-size:7px;gap:8px;white-space:nowrap}
+.sg-install-help{position:absolute;z-index:90;right:0;top:calc(100% + 10px);width:min(290px,calc(100vw - 32px));padding:14px 16px;background:#1a1712;border:1px solid #806744;color:#e8ddc9;font-size:11px;line-height:1.7;box-shadow:0 12px 30px #0008}
+.sg-install-wrap{position:relative}
+@media(max-width:760px){
+ .header-actions .sg-install-wrap{display:none}
+ .sg-install-dock{display:flex;justify-content:center;padding:11px 16px 13px;background:#15130f;border-bottom:1px solid rgba(198,163,109,.22)}
+ .sg-install-dock .sg-install-wrap{width:min(100%,360px)}
+ .sg-install-dock .sg-install-button{width:100%;min-height:46px;font-size:9px;letter-spacing:.14em}
+ .sg-install-dock .sg-install-help{top:auto;bottom:calc(100% + 8px);left:0;right:0;width:100%}
+ .sg-logo-clock{width:27px;height:27px}
+}
+@media(prefers-reduced-motion:reduce){.sg-install-button{transition:none}}
+/* Retrait complet des anciennes aiguilles superposées aux photos produits */
+.sg-watch-hands-layer{display:none!important}
