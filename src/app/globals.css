@@ -940,3 +940,27 @@ body{background:#11110f;color:#eee7da}
 @media(prefers-reduced-motion:reduce){.sg-install-button{transition:none}}
 /* Retrait complet des anciennes aiguilles superposées aux photos produits */
 .sg-watch-hands-layer{display:none!important}
+
+
+/* SG — partage natif de l'application et des fiches produits */
+.sg-share-wrap{display:inline-flex;min-width:0}
+.sg-share-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 13px;border:1px solid rgba(198,163,109,.55);border-radius:2px;background:rgba(22,19,15,.72);color:#e5cc9d;font-size:8px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;transition:background .2s,border-color .2s,transform .2s}
+.sg-share-button:hover{background:#c6a36d;border-color:#c6a36d;color:#17130d;transform:translateY(-1px)}
+.sg-share-compact{min-height:39px;padding:0 10px;font-size:7px;letter-spacing:.08em;white-space:nowrap}
+.sg-card-actions{display:flex;align-items:stretch;gap:8px;margin-top:13px}
+.sg-card-actions .sg-card-add{flex:1;min-width:0;margin-top:0}
+.sg-card-actions .sg-share-wrap{flex:0 0 auto}
+.sg-card-actions .sg-share-button{height:100%}
+.sg-product-info>.sg-share-wrap{margin-top:12px;width:100%}
+.sg-product-info>.sg-share-wrap .sg-share-button{width:100%;min-height:49px}
+.header-actions .sg-share-button{min-height:37px;padding-inline:10px;font-size:7px}
+@media(max-width:760px){
+ .header-actions{gap:10px}
+ .header-actions .sg-share-button{width:36px;height:36px;min-height:36px;padding:0;font-size:0;gap:0}
+ .header-actions .sg-share-button svg{width:16px;height:16px}
+ .sg-card-actions{gap:6px;margin-top:11px}
+ .sg-card-actions .sg-card-add{padding-inline:8px}
+ .sg-card-actions .sg-share-button{width:39px;min-height:45px;padding:0;font-size:0;gap:0}
+ .sg-card-actions .sg-share-button svg{width:15px;height:15px}
+}
+@media(max-width:380px){.sg-card-actions .sg-share-button{width:35px}}
