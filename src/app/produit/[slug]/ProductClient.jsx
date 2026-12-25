@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import { useProducts } from "../../../hooks/useProducts";
 import { useCart } from "../../../components/CartProvider";
+import ShareButton from "../../../components/ShareButton";
 
 export default function ProductClient({ slug }) {
   const { products, loading } = useProducts();
@@ -41,7 +42,7 @@ export default function ProductClient({ slug }) {
         {product.details?.length>0 && <div className="sg-product-details"><p className="eyebrow">L’ESPRIT DE LA PIÈCE</p><ul>{product.details.map((item,index)=><li key={index}><Check size={14}/><span>{item}</span></li>)}</ul></div>}
         <div className="sg-product-variant"><span className="eyebrow">VARIANTE</span><strong>{selectedSize}</strong></div>
         {sizes.length>1 && <div className="sg-product-sizes">{sizes.map(s=><button key={s} onClick={()=>setSize(s)} className={selectedSize===s?"active":""}>{s}</button>)}</div>}
-        <button className="sg-product-add" onClick={()=>{add(product,selectedSize);setAdded(true);}}>{added?<><Check size={16}/> AJOUTÉ AU PANIER</>:"AJOUTER À MON PANIER"}</button>
+        <button className="sg-product-add" onClick={()=>{add(product,selectedSize);setAdded(true);}}>{added?<><Check size={16}/> AJOUTÉ AU PANIER</>:"AJOUTER À MON PANIER"}</button><ShareButton product={product}/>
         <p className="sg-product-shipping">Livraison offerte dès 60 € d’achat.<br/>Informations de livraison et de retour à confirmer avant ouverture des ventes.</p>
         <div className="sg-product-signature"><span>SG</span><small>THE ART OF TIME · SILVER GENERATION</small></div>
       </div>
